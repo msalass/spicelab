@@ -2,7 +2,7 @@
 title: "¿Cuánto aportan los glaciares andinos al agua de Chile central y qué revelan los isótopos?"
 slug: "megasequia-glaciares-andinos-isotopos-agua"
 lang: "es"
-hreflang_pair: "/en/blog/central-chile-megadrought-andean-glaciers-isotopes/"
+hreflang_pair: "/en/journal/central-chile-megadrought-andean-glaciers-isotopes/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Hidrología Isotópica y Glaciares"

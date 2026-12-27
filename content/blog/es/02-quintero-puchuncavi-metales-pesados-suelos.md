@@ -2,7 +2,7 @@
 title: "¿Por qué persisten los metales pesados en los suelos de Quintero y Puchuncaví tras el cierre de Ventanas?"
 slug: "quintero-puchuncavi-metales-pesados-suelos"
 lang: "es"
-hreflang_pair: "/en/blog/quintero-puchuncavi-heavy-metals-soils/"
+hreflang_pair: "/en/journal/quintero-puchuncavi-heavy-metals-soils/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Geoquímica Ambiental"

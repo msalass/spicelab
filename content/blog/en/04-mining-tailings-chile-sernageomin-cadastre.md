@@ -2,7 +2,7 @@
 title: "How Many Mining Tailings Deposits Exist in Chile in 2026—and What Geochemical Risks Do They Pose?"
 slug: "mining-tailings-chile-sernageomin-cadastre"
 lang: "en"
-hreflang_pair: "/blog/relaves-mineros-chile-catastro-sernageomin/"
+hreflang_pair: "/bitacora/relaves-mineros-chile-catastro-sernageomin/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Mining & Geochemistry"

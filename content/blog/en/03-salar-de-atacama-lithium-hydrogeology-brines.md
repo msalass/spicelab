@@ -2,7 +2,7 @@
 title: "How Does Salar de Atacama Hydrogeology Work—and Why Does It Matter for Lithium Extraction?"
 slug: "salar-de-atacama-lithium-hydrogeology-brines"
 lang: "en"
-hreflang_pair: "/blog/salar-de-atacama-litio-hidrogeologia-salmueras/"
+hreflang_pair: "/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Hydrogeology & Lithium"

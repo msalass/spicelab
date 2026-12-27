@@ -29,9 +29,9 @@ const I18N = {
     locale: "es_CL",
     localeAlt: "en_US",
     home: "/",
-    blog: "/blog/",
-    blogEn: "/en/blog/",
-    feed: "/blog/feed.xml",
+    blog: "/bitacora/",
+    blogEn: "/en/journal/",
+    feed: "/bitacora/feed.xml",
     newsletter: "/newsletter/",
     newsletterThanks: "/newsletter/gracias/",
     formName: "newsletter-ciencia",
@@ -51,13 +51,15 @@ const I18N = {
     afterAgro: [
       ["/proyectos/", "Proyectos"],
       ["/muestras/", "Muestras"],
-      ["/blog/", "Blog"],
+      ["/bitacora/", "Bitácora"],
       ["/contacto/", "Contacto"],
     ],
     langSwitchCurrent: "ES",
     langSwitchOther: "EN",
     menuAria: "Abrir menú",
-    blogTitle: "Blog científico de SPICe Lab",
+    blogTitle: "Bitácora científica",
+    pageTitle: "Bitácora — SPICe Lab",
+    navLabel: "Bitácora",
     blogLead:
       "Análisis de geoquímica, agua, minería y clima en Chile, con fuentes oficiales y literatura revisada por pares.",
     readMore: "Leer artículo →",
@@ -83,12 +85,12 @@ const I18N = {
       "Suscríbete al newsletter de ciencia de SPICe Lab. Recibirás análisis claros sobre agua, minería, suelos y clima en Chile.",
     thanksTitle: "Gracias por suscribirte",
     thanksLead: "Tu correo quedó registrado en el newsletter científico de SPICe Lab.",
-    backToBlog: "Volver al blog",
+    backToBlog: "Volver a la bitácora",
     waText: "Hola%20SPICe%20Lab%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20sus%20servicios.",
     waAria: "Contáctanos por WhatsApp",
     footerLegal:
       "South Pacific Isotope Centre SpA · Lanco, Región de Los Ríos, Chile",
-    rssTitle: "SPICe Lab — Blog científico",
+    rssTitle: "SPICe Lab — Bitácora científica",
     rssDesc: "Artículos de geoquímica, agua, minería y clima en Chile.",
   },
   en: {
@@ -97,9 +99,9 @@ const I18N = {
     locale: "en_US",
     localeAlt: "es_CL",
     home: "/en/",
-    blog: "/en/blog/",
-    blogEn: "/en/blog/",
-    feed: "/en/blog/feed.xml",
+    blog: "/en/journal/",
+    blogEn: "/en/journal/",
+    feed: "/en/journal/feed.xml",
     newsletter: "/en/newsletter/",
     newsletterThanks: "/en/newsletter/thanks/",
     formName: "science-newsletter",
@@ -119,13 +121,15 @@ const I18N = {
     afterAgro: [
       ["/en/projects/", "Projects"],
       ["/en/samples/", "Samples"],
-      ["/en/blog/", "Blog"],
+      ["/en/journal/", "Journal"],
       ["/en/contact/", "Contact"],
     ],
     langSwitchCurrent: "EN",
     langSwitchOther: "ES",
     menuAria: "Open menu",
-    blogTitle: "SPICe Lab science blog",
+    blogTitle: "SPICe Lab Science Journal",
+    pageTitle: "Journal — SPICe Lab",
+    navLabel: "Journal",
     blogLead:
       "Geochemistry, water, mining, and climate explainers for Chile, grounded in official sources and peer-reviewed literature.",
     readMore: "Read article →",
@@ -151,11 +155,11 @@ const I18N = {
       "Subscribe to the SPICe Lab science newsletter for clear briefings on water, mining, soils, and climate in Chile.",
     thanksTitle: "Thanks for subscribing",
     thanksLead: "Your email is registered for the SPICe Lab science newsletter.",
-    backToBlog: "Back to the blog",
+    backToBlog: "Back to the journal",
     waText: "Hello%20SPICe%20Lab%2C%20I%20would%20like%20to%20inquire%20about%20your%20geochemistry%20services.",
     waAria: "Contact us on WhatsApp",
     footerLegal: "South Pacific Isotope Centre SpA · Lanco, Los Ríos Region, Chile",
-    rssTitle: "SPICe Lab — Science blog",
+    rssTitle: "SPICe Lab — Science Journal",
     rssDesc: "Geochemistry, water, mining, and climate articles about Chile.",
   },
 };
@@ -414,7 +418,7 @@ function footerHtml(pack) {
     <p class="footer-name">SPICe Lab</p>
     <p class="footer-legal">&copy; <span id="footer-yr">2026</span> ${pack.footerLegal}</p>
     <div class="site-footer-links">
-      <a href="${pack.blog}">Blog</a>
+      <a href="${pack.blog}">${pack.navLabel}</a>
       <a href="${pack.newsletter}">Newsletter</a>
       <a href="${pack.servicesHref}">${pack.lang === "es" ? "Servicios" : "Services"}</a>
       <a href="${pack.contactHref}">${pack.lang === "es" ? "Contacto" : "Contact"}</a>
@@ -529,7 +533,7 @@ function loadArticles(manifest) {
 }
 
 function articlePath(lang, slug) {
-  return lang === "es" ? `/blog/${slug}/` : `/en/blog/${slug}/`;
+  return lang === "es" ? `/bitacora/${slug}/` : `/en/journal/${slug}/`;
 }
 
 function buildArticlePage(article, lang, articles) {
@@ -553,6 +557,8 @@ function buildArticlePage(article, lang, articles) {
 
   const articleLd = {
     ...meta.json_ld.article,
+    mainEntityOfPage: canonical,
+    url: canonical,
     image: `${SITE}/assets/images/horizontal-positivo.png`,
     publisher: {
       "@type": "Organization",
@@ -576,6 +582,13 @@ function buildArticlePage(article, lang, articles) {
     .join("\n");
 
   const body = `<main class="blog-page">
+  <nav class="breadcrumbs" aria-label="${pack.lang === "es" ? "Migas de pan" : "Breadcrumb"}">
+    <a href="${pack.home}">${pack.lang === "es" ? "Inicio" : "Home"}</a>
+    <span aria-hidden="true">/</span>
+    <a href="${pack.blog}">${escapeHtml(pack.navLabel)}</a>
+    <span aria-hidden="true">/</span>
+    <span>${escapeHtml(meta.title)}</span>
+  </nav>
   <section class="blog-hero">
     <div class="blog-hero-inner">
       <span class="blog-kicker">${escapeHtml(meta.category)}</span>
@@ -626,14 +639,14 @@ ${relatedHtml}
     activeBlog: true,
   });
 
-  const outDir = lang === "es" ? `blog/${meta.slug}` : `en/blog/${meta.slug}`;
+  const outDir = lang === "es" ? `bitacora/${meta.slug}` : `en/journal/${meta.slug}`;
   writeFile(`${outDir}/index.html`, html);
 }
 
 function buildIndex(lang, articles) {
   const pack = I18N[lang];
-  const esUrl = `${SITE}/blog/`;
-  const enUrl = `${SITE}/en/blog/`;
+  const esUrl = `${SITE}/bitacora/`;
+  const enUrl = `${SITE}/en/journal/`;
   const canonical = lang === "es" ? esUrl : enUrl;
   const cards = articles
     .map((article) => {
@@ -657,6 +670,11 @@ function buildIndex(lang, articles) {
   })}</script>`;
 
   const body = `<main class="blog-page">
+  <nav class="breadcrumbs" aria-label="${pack.lang === "es" ? "Migas de pan" : "Breadcrumb"}">
+    <a href="${pack.home}">${pack.lang === "es" ? "Inicio" : "Home"}</a>
+    <span aria-hidden="true">/</span>
+    <span>${escapeHtml(pack.navLabel)}</span>
+  </nav>
   <section class="blog-hero">
     <div class="blog-hero-inner">
       <span class="blog-kicker">SPICe Lab</span>
@@ -676,7 +694,7 @@ ${cards}
 
   const html = pageShell({
     pack,
-    title: `${pack.blogTitle} | SPICe Lab`,
+    title: pack.pageTitle,
     description: pack.blogLead,
     canonical,
     esUrl,
@@ -685,7 +703,7 @@ ${cards}
     body,
     activeBlog: true,
   });
-  writeFile(lang === "es" ? "blog/index.html" : "en/blog/index.html", html);
+  writeFile(lang === "es" ? "bitacora/index.html" : "en/journal/index.html", html);
 }
 
 function buildNewsletterPages(lang) {
@@ -774,7 +792,7 @@ ${items}
   </channel>
 </rss>
 `;
-  writeFile(lang === "es" ? "blog/feed.xml" : "en/blog/feed.xml", xml);
+  writeFile(lang === "es" ? "bitacora/feed.xml" : "en/journal/feed.xml", xml);
 }
 
 function sitemapUrl(loc, lastmod, alternates) {
@@ -799,7 +817,7 @@ function buildSitemap(articles) {
     ["https://spicelab.cl/proyectos/", "https://spicelab.cl/en/projects/"],
     ["https://spicelab.cl/muestras/", "https://spicelab.cl/en/samples/"],
     ["https://spicelab.cl/contacto/", "https://spicelab.cl/en/contact/"],
-    ["https://spicelab.cl/blog/", "https://spicelab.cl/en/blog/"],
+    ["https://spicelab.cl/bitacora/", "https://spicelab.cl/en/journal/"],
     ["https://spicelab.cl/newsletter/", "https://spicelab.cl/en/newsletter/"],
   ];
   const urls = [];
@@ -836,7 +854,10 @@ function main() {
     for (const article of articles) buildArticlePage(article, lang, articles);
   }
   buildSitemap(articles);
-  console.log("Built bilingual blog, RSS feeds, newsletter pages, and sitemap.xml");
+  for (const stale of ["blog", "en/blog"]) {
+    fs.rmSync(path.join(ROOT, stale), { recursive: true, force: true });
+  }
+  console.log("Built bilingual Bitácora/Journal pages, RSS feeds, newsletter pages, and sitemap.xml");
 }
 
 main();

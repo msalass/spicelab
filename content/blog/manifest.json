@@ -6,8 +6,8 @@
     "default_branch": "main",
     "netlify_site_name": "spicelabchile",
     "netlify_site_id": "4a92edc2-6640-4e73-947a-7e92bb489c42",
-    "blog_base_es": "/blog/",
-    "blog_base_en": "/en/blog/"
+    "blog_base_es": "/bitacora/",
+    "blog_base_en": "/en/journal/"
   },
   "newsletter": {
     "brevo_list_id": 7,
@@ -32,8 +32,8 @@
       "es": {
         "file": "es/01-mapocho-los-bronces-geoquimica.md",
         "slug": "mapocho-los-bronces-geoquimica",
-        "url": "https://spicelab.cl/blog/mapocho-los-bronces-geoquimica/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/mapocho-los-bronces-geochemistry/",
+        "url": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
         "title": "¿Por qué se contaminó el río Mapocho con metales de Los Bronces y cómo ayuda la geoquímica?",
         "meta_description": "Cronología verificada de las descargas de Los Bronces al río Mapocho, cargos de la SMA, análisis climático del CR2 y cómo la geoquímica y los isótopos rastrean el origen de los metales.",
         "category": "Minería y Medio Ambiente",
@@ -65,7 +65,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/mapocho-los-bronces-geoquimica/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -132,8 +132,8 @@
       "en": {
         "file": "en/01-mapocho-los-bronces-geochemistry.md",
         "slug": "mapocho-los-bronces-geochemistry",
-        "url": "https://spicelab.cl/en/blog/mapocho-los-bronces-geochemistry/",
-        "hreflang_alternate": "https://spicelab.cl/blog/mapocho-los-bronces-geoquimica/",
+        "url": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
         "title": "Why Did Los Bronces Mine Discharges Contaminate Chile's Mapocho River—and How Can Geochemistry Help?",
         "meta_description": "Verified timeline of the 2026 Los Bronces discharges into Chile's Mapocho River, SMA charges, CR2 snowmelt analysis, and how geochemistry and isotopes trace metal sources.",
         "category": "Mining & Environment",
@@ -165,7 +165,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/mapocho-los-bronces-geochemistry/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -244,8 +244,8 @@
       "es": {
         "file": "es/02-quintero-puchuncavi-metales-pesados-suelos.md",
         "slug": "quintero-puchuncavi-metales-pesados-suelos",
-        "url": "https://spicelab.cl/blog/quintero-puchuncavi-metales-pesados-suelos/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/quintero-puchuncavi-heavy-metals-soils/",
+        "url": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
         "title": "¿Por qué persisten los metales pesados en los suelos de Quintero y Puchuncaví tras el cierre de Ventanas?",
         "meta_description": "Qué revela la geoquímica ambiental sobre arsénico, cobre, plomo y zinc en los suelos de Quintero y Puchuncaví después del cierre de la Fundición Ventanas en 2023.",
         "category": "Geoquímica Ambiental",
@@ -277,7 +277,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/quintero-puchuncavi-metales-pesados-suelos/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -340,8 +340,8 @@
       "en": {
         "file": "en/02-quintero-puchuncavi-heavy-metals-soils.md",
         "slug": "quintero-puchuncavi-heavy-metals-soils",
-        "url": "https://spicelab.cl/en/blog/quintero-puchuncavi-heavy-metals-soils/",
-        "hreflang_alternate": "https://spicelab.cl/blog/quintero-puchuncavi-metales-pesados-suelos/",
+        "url": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
         "title": "Why Do Heavy Metals Persist in Quintero-Puchuncaví Soils After the Ventanas Smelter Closure?",
         "meta_description": "What peer-reviewed environmental geochemistry reveals about arsenic, copper, lead, and zinc in Quintero-Puchuncaví soils following Codelco's 2023 Ventanas smelter closure.",
         "category": "Environmental Geochemistry",
@@ -373,7 +373,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/quintero-puchuncavi-heavy-metals-soils/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -448,8 +448,8 @@
       "es": {
         "file": "es/03-salar-de-atacama-litio-hidrogeologia-salmueras.md",
         "slug": "salar-de-atacama-litio-hidrogeologia-salmueras",
-        "url": "https://spicelab.cl/blog/salar-de-atacama-litio-hidrogeologia-salmueras/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/salar-de-atacama-lithium-hydrogeology-brines/",
+        "url": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
         "title": "¿Cómo funciona la hidrogeología del Salar de Atacama y por qué importa para la extracción de litio?",
         "meta_description": "Explicación hidrogeológica del Salar de Atacama: cómo interactúan las salmueras ricas en litio con el agua dulce marginal, qué muestran los modelos científicos y el rol de los isótopos.",
         "category": "Hidrogeología y Litio",
@@ -481,7 +481,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/salar-de-atacama-litio-hidrogeologia-salmueras/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -542,8 +542,8 @@
       "en": {
         "file": "en/03-salar-de-atacama-lithium-hydrogeology-brines.md",
         "slug": "salar-de-atacama-lithium-hydrogeology-brines",
-        "url": "https://spicelab.cl/en/blog/salar-de-atacama-lithium-hydrogeology-brines/",
-        "hreflang_alternate": "https://spicelab.cl/blog/salar-de-atacama-litio-hidrogeologia-salmueras/",
+        "url": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
         "title": "How Does Salar de Atacama Hydrogeology Work—and Why Does It Matter for Lithium Extraction?",
         "meta_description": "Hydrogeology of Chile's Salar de Atacama explained: how dense lithium brines interact with marginal freshwater, what peer-reviewed models show, and how isotopes help monitor the basin.",
         "category": "Hydrogeology & Lithium",
@@ -575,7 +575,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/salar-de-atacama-lithium-hydrogeology-brines/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -648,8 +648,8 @@
       "es": {
         "file": "es/04-relaves-mineros-chile-catastro-sernageomin.md",
         "slug": "relaves-mineros-chile-catastro-sernageomin",
-        "url": "https://spicelab.cl/blog/relaves-mineros-chile-catastro-sernageomin/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/mining-tailings-chile-sernageomin-cadastre/",
+        "url": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
         "title": "¿Cuántos relaves mineros hay en Chile en 2026 y qué riesgos geoquímicos representan?",
         "meta_description": "Cifras actualizadas del catastro 2026 de Sernageomin: 839 depósitos de relaves en Chile, distribución regional, estado de operación y riesgos geoquímicos como el drenaje ácido.",
         "category": "Minería y Geoquímica",
@@ -681,7 +681,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/relaves-mineros-chile-catastro-sernageomin/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -744,8 +744,8 @@
       "en": {
         "file": "en/04-mining-tailings-chile-sernageomin-cadastre.md",
         "slug": "mining-tailings-chile-sernageomin-cadastre",
-        "url": "https://spicelab.cl/en/blog/mining-tailings-chile-sernageomin-cadastre/",
-        "hreflang_alternate": "https://spicelab.cl/blog/relaves-mineros-chile-catastro-sernageomin/",
+        "url": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
         "title": "How Many Mining Tailings Deposits Exist in Chile in 2026—and What Geochemical Risks Do They Pose?",
         "meta_description": "Updated 2026 Sernageomin cadastre figures: 839 mining tailings deposits in Chile, regional distribution, operational status, and geochemical risks like acid mine drainage.",
         "category": "Mining & Geochemistry",
@@ -777,7 +777,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/mining-tailings-chile-sernageomin-cadastre/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -852,8 +852,8 @@
       "es": {
         "file": "es/05-arsenico-norte-de-chile-origen-agua.md",
         "slug": "arsenico-norte-de-chile-origen-agua",
-        "url": "https://spicelab.cl/blog/arsenico-norte-de-chile-origen-agua/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/arsenic-northern-chile-sources-water/",
+        "url": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
         "title": "¿Por qué hay tanto arsénico en el agua del norte de Chile: origen geológico o minería?",
         "meta_description": "Origen natural volcánico e hidrotermal versus minería en el arsénico de Antofagasta y el río Loa, la norma chilena NCh 409 (0,01 mg/L) y cómo la geoquímica distingue fuentes.",
         "category": "Geoquímica del Agua",
@@ -885,7 +885,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/arsenico-norte-de-chile-origen-agua/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -947,8 +947,8 @@
       "en": {
         "file": "en/05-arsenic-northern-chile-sources-water.md",
         "slug": "arsenic-northern-chile-sources-water",
-        "url": "https://spicelab.cl/en/blog/arsenic-northern-chile-sources-water/",
-        "hreflang_alternate": "https://spicelab.cl/blog/arsenico-norte-de-chile-origen-agua/",
+        "url": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
         "title": "Why Is Arsenic So High in Northern Chile's Water: Natural Geology or Mining?",
         "meta_description": "Natural Andean volcanism and hydrothermal enrichment versus mining in northern Chile's arsenic waters (Antofagasta & Loa River), Chile's NCh 409 standard (10 µg/L), and geochemical source tracing.",
         "category": "Water Geochemistry",
@@ -980,7 +980,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/arsenic-northern-chile-sources-water/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -1054,8 +1054,8 @@
       "es": {
         "file": "es/06-el-nino-chile-lluvias-megasequia.md",
         "slug": "el-nino-chile-lluvias-megasequia",
-        "url": "https://spicelab.cl/blog/el-nino-chile-lluvias-megasequia/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/el-nino-chile-rainfall-megadrought/",
+        "url": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
         "title": "¿Cómo cambia El Niño las lluvias, la megasequía y el agua en Chile — y qué mostró el evento de 2026?",
         "meta_description": "Cómo el fenómeno El Niño (ENOS) altera las lluvias en Chile central y la Patagonia, qué dejó el Niño histórico de 2026 según el CR2 y por qué un año lluvioso no termina la tendencia de aridificación.",
         "category": "Clima y Recursos Hídricos",
@@ -1087,7 +1087,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/el-nino-chile-lluvias-megasequia/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -1149,8 +1149,8 @@
       "en": {
         "file": "en/06-el-nino-chile-rainfall-megadrought.md",
         "slug": "el-nino-chile-rainfall-megadrought",
-        "url": "https://spicelab.cl/en/blog/el-nino-chile-rainfall-megadrought/",
-        "hreflang_alternate": "https://spicelab.cl/blog/el-nino-chile-lluvias-megasequia/",
+        "url": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
         "title": "How Does El Niño Reshape Chile's Rainfall and Megadrought—and What Did the 2026 Event Reveal?",
         "meta_description": "How ENSO (El Niño) transforms rainfall across Central Chile and Patagonia, what CR2 reported during the historic 2026 El Niño, and why wet years do not erase long-term drying.",
         "category": "Climate & Water Resources",
@@ -1182,7 +1182,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/el-nino-chile-rainfall-megadrought/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -1256,8 +1256,8 @@
       "es": {
         "file": "es/07-megasequia-glaciares-andinos-isotopos-agua.md",
         "slug": "megasequia-glaciares-andinos-isotopos-agua",
-        "url": "https://spicelab.cl/blog/megasequia-glaciares-andinos-isotopos-agua/",
-        "hreflang_alternate": "https://spicelab.cl/en/blog/central-chile-megadrought-andean-glaciers-isotopes/",
+        "url": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
         "title": "¿Cuánto aportan los glaciares andinos al agua de Chile central y qué revelan los isótopos?",
         "meta_description": "Datos del Inventario Público de Glaciares 2022 de la DGA (26.169 glaciares), pérdida de masa andina según Dussaillant et al. (2019) y cómo los isótopos del agua separan nieve, glaciar y agua subterránea.",
         "category": "Hidrología Isotópica y Glaciares",
@@ -1289,7 +1289,7 @@
             "inLanguage": "es-CL",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/blog/megasequia-glaciares-andinos-isotopos-agua/",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",
@@ -1350,8 +1350,8 @@
       "en": {
         "file": "en/07-central-chile-megadrought-andean-glaciers-isotopes.md",
         "slug": "central-chile-megadrought-andean-glaciers-isotopes",
-        "url": "https://spicelab.cl/en/blog/central-chile-megadrought-andean-glaciers-isotopes/",
-        "hreflang_alternate": "https://spicelab.cl/blog/megasequia-glaciares-andinos-isotopos-agua/",
+        "url": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
         "title": "How Much Do Andean Glaciers Contribute to Central Chile's Water—and What Do Isotopes Reveal?",
         "meta_description": "Official DGA 2022 glacier inventory (26,169 glaciers), Andean ice loss from Dussaillant et al. (2019), and how stable water isotopes separate snowmelt, glacier melt, and groundwater.",
         "category": "Isotope Hydrology & Glaciers",
@@ -1383,7 +1383,7 @@
             "inLanguage": "en",
             "datePublished": "2026-12-27",
             "dateModified": "2026-12-27",
-            "mainEntityOfPage": "https://spicelab.cl/en/blog/central-chile-megadrought-andean-glaciers-isotopes/",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
             "author": {
               "@type": "Person",
               "name": "Dr. Marcos Salas-Saavedra",

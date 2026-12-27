@@ -2,7 +2,7 @@
 title: "Why Is Arsenic So High in Northern Chile's Water: Natural Geology or Mining?"
 slug: "arsenic-northern-chile-sources-water"
 lang: "en"
-hreflang_pair: "/blog/arsenico-norte-de-chile-origen-agua/"
+hreflang_pair: "/bitacora/arsenico-norte-de-chile-origen-agua/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Water Geochemistry"

@@ -89,10 +89,10 @@ Un push a `main` en `msalass/spice-agro` (y en los repos de los otros sitios) sa
 ```bash
 npm test         # tests offline (node --test), sin red ni clave
 npm run check    # sintaxis + knowledge sincronizado
-npm run build:blog  # regenera /blog, /en/blog, RSS y sitemap.xml
+npm run build:blog  # regenera /bitacora, /en/journal, RSS y sitemap.xml
 npm run demo     # http://localhost:8888/  (?site=huerto|agro · ?nowa = sin botón WhatsApp)
 ```
 
-El blog científico bilingüe vive en `content/blog/` (Markdown + `manifest.json`). Como Netlify publica `.` sin build, hay que correr `npm run build:blog` y commitear el HTML generado. El newsletter de ciencia usa los formularios Netlify `newsletter-ciencia` y `science-newsletter`; `netlify/functions/submission-created.js` sincroniza esas altas a Brevo lista 7 cuando `BREVO_API_KEY` está definida en el sitio `spicelabchile`.
+La bitácora científica bilingüe (Journal en inglés) vive en `content/blog/` (Markdown + `manifest.json`) y se publica en `/bitacora/` y `/en/journal/`. Como Netlify publica `.` sin build, hay que correr `npm run build:blog` y commitear el HTML generado. El newsletter de ciencia usa los formularios Netlify `newsletter-ciencia` y `science-newsletter`; `netlify/functions/submission-created.js` sincroniza esas altas a Brevo lista 7 cuando `BREVO_API_KEY` está definida en el sitio `spicelabchile`.
 
 Node 18+, cero dependencias. Nunca hagas commit de `.env`.

@@ -13,7 +13,7 @@ Hello,
 
 I'm Marcos Salas-Saavedra, PhD in Geochemistry and founder of SPICe Lab. Thank you for joining the inaugural issue of our science newsletter.
 
-We launched this newsletter—and our new bilingual science blog at **spicelab.cl/en/blog/**—because Chile sits at the center of global debates on copper and lithium mining, tailings, arsenic, drought, glaciers, and El Niño. Headlines often stop at bulk numbers, yet environmental geochemistry and isotope hydrology let us dig deeper into sources, mechanisms, and long-term risks.
+We launched this newsletter—and our new bilingual Science Journal at **spicelab.cl/en/journal/**—because Chile sits at the center of global debates on copper and lithium mining, tailings, arsenic, drought, glaciers, and El Niño. Headlines often stop at bulk numbers, yet environmental geochemistry and isotope hydrology let us dig deeper into sources, mechanisms, and long-term risks.
 
 Once a month, we'll send concise, primary-source analyses grounded in official records and peer-reviewed science.
 
@@ -22,13 +22,13 @@ Once a month, we'll send concise, primary-source analyses grounded in official r
 ## Highlights from our launch batch
 
 1. **Mapocho River & Los Bronces Mine:** A verified timeline of the late-2026 discharges, the SMA's three formal charges, the operational halt extended through January 15, 2027, CR2's snowmelt analysis, and why falling dissolved manganese does not mean metals have vanished from riverbed sediments.
-   → [Read the article](https://spicelab.cl/en/blog/mapocho-los-bronces-geochemistry/)
+   → [Read the article](https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/)
 
 2. **Chile's 839 Mining Tailings Deposits (2026 Sernageomin Cadastre):** Nearly four in five deposits are inactive (331) or abandoned (348), with three-quarters concentrated in Coquimbo and Atacama. We break down acid mine drainage and how sulfate and water isotopes trace seepage.
-   → [Read the article](https://spicelab.cl/en/blog/mining-tailings-chile-sernageomin-cadastre/)
+   → [Read the article](https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/)
 
 3. **The Historic 2026 El Niño & Central Chile's Megadrought:** Why this winter's storms—bringing an estimated US$1.2 billion in public-infrastructure damage per MOP figures cited by CR2—replenish reservoirs without erasing Central Chile's long-term drying trend.
-   → [Read the article](https://spicelab.cl/en/blog/el-nino-chile-rainfall-megadrought/)
+   → [Read the article](https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/)
 
 Also live in our launch batch: deep dives on **Quintero-Puchuncaví heavy metals**, **Salar de Atacama lithium brine hydrogeology**, **natural vs. mining arsenic in northern Chile**, and **Andean glacier retreat traced with water isotopes**.
 

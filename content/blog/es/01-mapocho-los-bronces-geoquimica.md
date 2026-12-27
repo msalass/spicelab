@@ -2,7 +2,7 @@
 title: "¿Por qué se contaminó el río Mapocho con metales de Los Bronces y cómo ayuda la geoquímica?"
 slug: "mapocho-los-bronces-geoquimica"
 lang: "es"
-hreflang_pair: "/en/blog/mapocho-los-bronces-geochemistry/"
+hreflang_pair: "/en/journal/mapocho-los-bronces-geochemistry/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Minería y Medio Ambiente"

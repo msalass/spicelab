@@ -2,7 +2,7 @@
 title: "¿Cómo cambia El Niño las lluvias, la megasequía y el agua en Chile — y qué mostró el evento de 2026?"
 slug: "el-nino-chile-lluvias-megasequia"
 lang: "es"
-hreflang_pair: "/en/blog/el-nino-chile-rainfall-megadrought/"
+hreflang_pair: "/en/journal/el-nino-chile-rainfall-megadrought/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Clima y Recursos Hídricos"

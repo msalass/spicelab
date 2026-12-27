@@ -2,7 +2,7 @@
 title: "Why Do Heavy Metals Persist in Quintero-Puchuncaví Soils After the Ventanas Smelter Closure?"
 slug: "quintero-puchuncavi-heavy-metals-soils"
 lang: "en"
-hreflang_pair: "/blog/quintero-puchuncavi-metales-pesados-suelos/"
+hreflang_pair: "/bitacora/quintero-puchuncavi-metales-pesados-suelos/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Environmental Geochemistry"

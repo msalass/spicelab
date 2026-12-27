@@ -22,7 +22,7 @@ function extractJsonLd(html) {
   return blocks;
 }
 
-describe("bilingual science blog build", () => {
+describe("bilingual science journal build", () => {
   before(() => {
     const result = spawnSync(process.execPath, ["scripts/build-blog.mjs"], {
       cwd: ROOT,
@@ -34,16 +34,22 @@ describe("bilingual science blog build", () => {
   it("builds ES and EN indexes, articles, feeds, and newsletter pages", () => {
     const manifest = JSON.parse(read("content/blog/manifest.json"));
     assert.equal(manifest.articles.length, 7);
-    assert.ok(fs.existsSync(path.join(ROOT, "blog/index.html")));
-    assert.ok(fs.existsSync(path.join(ROOT, "en/blog/index.html")));
-    assert.ok(fs.existsSync(path.join(ROOT, "blog/feed.xml")));
-    assert.ok(fs.existsSync(path.join(ROOT, "en/blog/feed.xml")));
+    assert.ok(fs.existsSync(path.join(ROOT, "bitacora/index.html")));
+    assert.ok(fs.existsSync(path.join(ROOT, "en/journal/index.html")));
+    assert.ok(fs.existsSync(path.join(ROOT, "bitacora/feed.xml")));
+    assert.ok(fs.existsSync(path.join(ROOT, "en/journal/feed.xml")));
+    assert.equal(fs.existsSync(path.join(ROOT, "blog")), false);
+    assert.equal(fs.existsSync(path.join(ROOT, "en/blog")), false);
     assert.ok(fs.existsSync(path.join(ROOT, "newsletter/index.html")));
     assert.ok(fs.existsSync(path.join(ROOT, "en/newsletter/index.html")));
 
     for (const article of manifest.articles) {
-      const esHtml = read(`blog/${article.es.slug}/index.html`);
-      const enHtml = read(`en/blog/${article.en.slug}/index.html`);
+      const esHtml = read(`bitacora/${article.es.slug}/index.html`);
+      const enHtml = read(`en/journal/${article.en.slug}/index.html`);
+      assert.match(esHtml, /Bitácora/);
+      assert.match(enHtml, /Journal/);
+      assert.doesNotMatch(esHtml, />Blog</);
+      assert.doesNotMatch(enHtml, />Blog</);
       assert.match(esHtml, /class="direct-answer"/);
       assert.match(enHtml, /class="direct-answer"/);
       assert.match(esHtml, /hreflang="es-CL"/);
@@ -68,8 +74,10 @@ describe("bilingual science blog build", () => {
 
   it("writes a sitemap of live URLs without outdated /about/ or /es/ entries", () => {
     const sitemap = read("sitemap.xml");
-    assert.match(sitemap, /https:\/\/spicelab.cl\/blog\//);
-    assert.match(sitemap, /https:\/\/spicelab.cl\/en\/blog\//);
+    assert.match(sitemap, /https:\/\/spicelab.cl\/bitacora\//);
+    assert.match(sitemap, /https:\/\/spicelab.cl\/en\/journal\//);
+    assert.doesNotMatch(sitemap, /https:\/\/spicelab.cl\/blog\//);
+    assert.doesNotMatch(sitemap, /https:\/\/spicelab.cl\/en\/blog\//);
     assert.match(sitemap, /https:\/\/spicelab.cl\/acerca-de\//);
     assert.doesNotMatch(sitemap, /https:\/\/spicelab.cl\/about\//);
     assert.doesNotMatch(sitemap, /https:\/\/spicelab.cl\/es\//);

@@ -2,7 +2,7 @@
 title: "How Does El Niño Reshape Chile's Rainfall and Megadrought—and What Did the 2026 Event Reveal?"
 slug: "el-nino-chile-rainfall-megadrought"
 lang: "en"
-hreflang_pair: "/blog/el-nino-chile-lluvias-megasequia/"
+hreflang_pair: "/bitacora/el-nino-chile-lluvias-megasequia/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Climate & Water Resources"

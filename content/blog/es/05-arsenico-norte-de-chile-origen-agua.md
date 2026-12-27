@@ -2,7 +2,7 @@
 title: "¿Por qué hay tanto arsénico en el agua del norte de Chile: origen geológico o minería?"
 slug: "arsenico-norte-de-chile-origen-agua"
 lang: "es"
-hreflang_pair: "/en/blog/arsenic-northern-chile-sources-water/"
+hreflang_pair: "/en/journal/arsenic-northern-chile-sources-water/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Geoquímica del Agua"

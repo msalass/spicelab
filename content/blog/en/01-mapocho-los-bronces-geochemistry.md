@@ -2,7 +2,7 @@
 title: "Why Did Los Bronces Mine Discharges Contaminate Chile's Mapocho River—and How Can Geochemistry Help?"
 slug: "mapocho-los-bronces-geochemistry"
 lang: "en"
-hreflang_pair: "/blog/mapocho-los-bronces-geoquimica/"
+hreflang_pair: "/bitacora/mapocho-los-bronces-geoquimica/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Mining & Environment"

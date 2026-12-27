@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SPICe Lab — Bitácora científica</title>
+    <link>https://spicelab.cl/bitacora/</link>
+    <description>Artículos de geoquímica, agua, minería y clima en Chile.</description>
+    <language>es-cl</language>
+    <item>
+      <title>¿Por qué se contaminó el río Mapocho con metales de Los Bronces y cómo ayuda la geoquímica?</title>
+      <link>https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/</link>
+      <guid>https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cronología verificada de las descargas de Los Bronces al río Mapocho, cargos de la SMA, análisis climático del CR2 y cómo la geoquímica y los isótopos rastrean el origen de los metales.</description>
+    </item>
+    <item>
+      <title>¿Por qué persisten los metales pesados en los suelos de Quintero y Puchuncaví tras el cierre de Ventanas?</title>
+      <link>https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/</link>
+      <guid>https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Qué revela la geoquímica ambiental sobre arsénico, cobre, plomo y zinc en los suelos de Quintero y Puchuncaví después del cierre de la Fundición Ventanas en 2023.</description>
+    </item>
+    <item>
+      <title>¿Cómo funciona la hidrogeología del Salar de Atacama y por qué importa para la extracción de litio?</title>
+      <link>https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/</link>
+      <guid>https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Explicación hidrogeológica del Salar de Atacama: cómo interactúan las salmueras ricas en litio con el agua dulce marginal, qué muestran los modelos científicos y el rol de los isótopos.</description>
+    </item>
+    <item>
+      <title>¿Cuántos relaves mineros hay en Chile en 2026 y qué riesgos geoquímicos representan?</title>
+      <link>https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/</link>
+      <guid>https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cifras actualizadas del catastro 2026 de Sernageomin: 839 depósitos de relaves en Chile, distribución regional, estado de operación y riesgos geoquímicos como el drenaje ácido.</description>
+    </item>
+    <item>
+      <title>¿Por qué hay tanto arsénico en el agua del norte de Chile: origen geológico o minería?</title>
+      <link>https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/</link>
+      <guid>https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Origen natural volcánico e hidrotermal versus minería en el arsénico de Antofagasta y el río Loa, la norma chilena NCh 409 (0,01 mg/L) y cómo la geoquímica distingue fuentes.</description>
+    </item>
+    <item>
+      <title>¿Cómo cambia El Niño las lluvias, la megasequía y el agua en Chile — y qué mostró el evento de 2026?</title>
+      <link>https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/</link>
+      <guid>https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cómo el fenómeno El Niño (ENOS) altera las lluvias en Chile central y la Patagonia, qué dejó el Niño histórico de 2026 según el CR2 y por qué un año lluvioso no termina la tendencia de aridificación.</description>
+    </item>
+    <item>
+      <title>¿Cuánto aportan los glaciares andinos al agua de Chile central y qué revelan los isótopos?</title>
+      <link>https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/</link>
+      <guid>https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Datos del Inventario Público de Glaciares 2022 de la DGA (26.169 glaciares), pérdida de masa andina según Dussaillant et al. (2019) y cómo los isótopos del agua separan nieve, glaciar y agua subterránea.</description>
+    </item>
+  </channel>
+</rss>

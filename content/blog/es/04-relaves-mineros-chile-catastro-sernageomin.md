@@ -2,7 +2,7 @@
 title: "¿Cuántos relaves mineros hay en Chile en 2026 y qué riesgos geoquímicos representan?"
 slug: "relaves-mineros-chile-catastro-sernageomin"
 lang: "es"
-hreflang_pair: "/en/blog/mining-tailings-chile-sernageomin-cadastre/"
+hreflang_pair: "/en/journal/mining-tailings-chile-sernageomin-cadastre/"
 publish_date: "2026-12-27"
 author: "Dr. Marcos Salas-Saavedra"
 category: "Minería y Geoquímica"
