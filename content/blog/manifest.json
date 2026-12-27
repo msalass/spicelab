@@ -1,0 +1,1446 @@
+{
+  "generated_at": "2026-12-27",
+  "site": {
+    "domain": "https://spicelab.cl",
+    "github_repo": "https://github.com/msalass/spicelab",
+    "default_branch": "main",
+    "netlify_site_name": "spicelabchile",
+    "netlify_site_id": "4a92edc2-6640-4e73-947a-7e92bb489c42",
+    "blog_base_es": "/bitacora/",
+    "blog_base_en": "/en/journal/"
+  },
+  "newsletter": {
+    "brevo_list_id": 7,
+    "brevo_list_name": "Newsletter SPICe Lab (Ciencia)",
+    "brevo_folder_id": 1,
+    "separate_from_agro_list_id": 6,
+    "issue_1_es": "newsletter-01-es.md",
+    "issue_1_en": "newsletter-01-en.md"
+  },
+  "articles": [
+    {
+      "id": "01",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/01-mapocho-los-bronces-geoquimica.md",
+        "slug": "mapocho-los-bronces-geoquimica",
+        "url": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
+        "title": "¿Por qué se contaminó el río Mapocho con metales de Los Bronces y cómo ayuda la geoquímica?",
+        "meta_description": "Cronología verificada de las descargas de Los Bronces al río Mapocho, cargos de la SMA, análisis climático del CR2 y cómo la geoquímica y los isótopos rastrean el origen de los metales.",
+        "category": "Minería y Medio Ambiente",
+        "word_count": 2173,
+        "faq": [
+          {
+            "question": "¿Cuál es el límite chileno de manganeso y cobre para agua de riego?",
+            "answer": "La norma chilena NCh 1333 fija un valor máximo de 0,2 mg/L tanto para manganeso como para cobre en aguas destinadas a riego agrícola."
+          },
+          {
+            "question": "¿La SMA ya sancionó definitivamente a Anglo American por el caso Los Bronces?",
+            "answer": "No todavía. El 17 de diciembre de 2026 la SMA formuló tres cargos (uno gravísimo, uno grave y uno leve) y el 26 de diciembre extendió la paralización cautelar hasta el 15 de enero de 2027, pero el procedimiento sancionatorio sigue en curso."
+          },
+          {
+            "question": "¿Que baje el manganeso en el agua significa que el río Mapocho ya se limpió?",
+            "answer": "No necesariamente. Al subir el pH en el río, parte de los metales disueltos precipita o se adhiere a los sedimentos del fondo, donde puede permanecer y eventualmente removilizarse durante crecidas o cambios químicos del agua."
+          },
+          {
+            "question": "¿Se puede diferenciar la contaminación minera de los metales naturales de la cordillera?",
+            "answer": "Sí, en muchos casos se logra combinando muestreos aguas arriba y aguas abajo con proporciones de elementos traza e isótopos estables de azufre, oxígeno e hidrógeno."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Por qué se contaminó el río Mapocho con metales de Los Bronces y cómo ayuda la geoquímica?",
+            "description": "Cronología verificada de las descargas de Los Bronces al río Mapocho, cargos de la SMA, análisis climático del CR2 y cómo la geoquímica y los isótopos rastrean el origen de los metales.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cuál es el límite chileno de manganeso y cobre para agua de riego?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La norma chilena NCh 1333 fija un valor máximo de 0,2 mg/L tanto para manganeso como para cobre en aguas destinadas a riego agrícola."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿La SMA ya sancionó definitivamente a Anglo American por el caso Los Bronces?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No todavía. El 17 de diciembre de 2026 la SMA formuló tres cargos (uno gravísimo, uno grave y uno leve) y el 26 de diciembre extendió la paralización cautelar hasta el 15 de enero de 2027, pero el procedimiento sancionatorio sigue en curso."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Que baje el manganeso en el agua significa que el río Mapocho ya se limpió?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No necesariamente. Al subir el pH en el río, parte de los metales disueltos precipita o se adhiere a los sedimentos del fondo, donde puede permanecer y eventualmente removilizarse durante crecidas o cambios químicos del agua."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Se puede diferenciar la contaminación minera de los metales naturales de la cordillera?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí, en muchos casos se logra combinando muestreos aguas arriba y aguas abajo con proporciones de elementos traza e isótopos estables de azufre, oxígeno e hidrógeno."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://portal.sma.gob.cl/index.php/sma-formula-cargos-a-anglo-american-los-bronces-por-descargas-al-estero-san-francisco-que-habrian-causado-dano-ambiental-y-por-el-reporte-tardio-e-incompleto-de-la-contingencia/",
+          "https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+          "https://www.cr2.cl/analisis-cr2-los-bronces-y-los-deshielos-de-2026-condiciones-hidrometeorologicas-excepcionales/",
+          "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/",
+          "https://www.latercera.com/nacional/noticia/extienden-hasta-el-15-de-enero-la-paralizacion-de-la-faena-los-bronces-tras-contaminacion-en-rio-mapocho/",
+          "https://www.pauta.cl/actualidad/2026/12/25/manganeso-disminuye-un-98-y-gobierno-solicitara-renovar-la-paralizacion-de-la-faena-los-bronces.html",
+          "https://forbes.cl/actualidad/2026-12-24/los-bronces-cronologia-de-una-catastrofe/",
+          "https://doi.org/10.1021/es040093a",
+          "https://doi.org/10.1021/es061654w",
+          "https://doi.org/10.1016/j.apgeochem.2015.02.008"
+        ]
+      },
+      "en": {
+        "file": "en/01-mapocho-los-bronces-geochemistry.md",
+        "slug": "mapocho-los-bronces-geochemistry",
+        "url": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/",
+        "title": "Why Did Los Bronces Mine Discharges Contaminate Chile's Mapocho River—and How Can Geochemistry Help?",
+        "meta_description": "Verified timeline of the 2026 Los Bronces discharges into Chile's Mapocho River, SMA charges, CR2 snowmelt analysis, and how geochemistry and isotopes trace metal sources.",
+        "category": "Mining & Environment",
+        "word_count": 1661,
+        "faq": [
+          {
+            "question": "What is Chile's irrigation-water limit for manganese and copper?",
+            "answer": "Chilean standard NCh 1333 sets a maximum concentration of 0.2 mg/L for both manganese and copper in agricultural irrigation water."
+          },
+          {
+            "question": "Has the SMA issued a final fine against Anglo American for the Los Bronces discharges?",
+            "answer": "Not yet. On December 17, 2026, the SMA filed three formal charges, and on December 26 it extended the preventive operational halt through January 15, 2027. The sanctioning process remains ongoing."
+          },
+          {
+            "question": "Does lower manganese in river water mean the Mapocho River is completely clean?",
+            "answer": "Not necessarily. As river pH neutralizes acidic discharges, metals can precipitate or adsorb onto riverbed sediments, where they may persist and later remobilize during high flows or chemical changes."
+          },
+          {
+            "question": "Can scientists distinguish mining metals from natural Andean background levels?",
+            "answer": "In many cases, yes—by combining upstream/downstream sampling with trace-element ratios and stable isotopes of sulfur, oxygen, and hydrogen."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Why Did Los Bronces Mine Discharges Contaminate Chile's Mapocho River—and How Can Geochemistry Help?",
+            "description": "Verified timeline of the 2026 Los Bronces discharges into Chile's Mapocho River, SMA charges, CR2 snowmelt analysis, and how geochemistry and isotopes trace metal sources.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Chile's irrigation-water limit for manganese and copper?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Chilean standard NCh 1333 sets a maximum concentration of 0.2 mg/L for both manganese and copper in agricultural irrigation water."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Has the SMA issued a final fine against Anglo American for the Los Bronces discharges?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not yet. On December 17, 2026, the SMA filed three formal charges, and on December 26 it extended the preventive operational halt through January 15, 2027. The sanctioning process remains ongoing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does lower manganese in river water mean the Mapocho River is completely clean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not necessarily. As river pH neutralizes acidic discharges, metals can precipitate or adsorb onto riverbed sediments, where they may persist and later remobilize during high flows or chemical changes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can scientists distinguish mining metals from natural Andean background levels?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "In many cases, yes—by combining upstream/downstream sampling with trace-element ratios and stable isotopes of sulfur, oxygen, and hydrogen."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://portal.sma.gob.cl/index.php/sma-formula-cargos-a-anglo-american-los-bronces-por-descargas-al-estero-san-francisco-que-habrian-causado-dano-ambiental-y-por-el-reporte-tardio-e-incompleto-de-la-contingencia/",
+          "https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+          "https://www.cr2.cl/analisis-cr2-los-bronces-y-los-deshielos-de-2026-condiciones-hidrometeorologicas-excepcionales/",
+          "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/",
+          "https://www.latercera.com/nacional/noticia/extienden-hasta-el-15-de-enero-la-paralizacion-de-la-faena-los-bronces-tras-contaminacion-en-rio-mapocho/",
+          "https://www.pauta.cl/actualidad/2026/12/25/manganeso-disminuye-un-98-y-gobierno-solicitara-renovar-la-paralizacion-de-la-faena-los-bronces.html",
+          "https://forbes.cl/actualidad/2026-12-24/los-bronces-cronologia-de-una-catastrofe/",
+          "https://doi.org/10.1021/es040093a",
+          "https://doi.org/10.1021/es061654w",
+          "https://doi.org/10.1016/j.apgeochem.2015.02.008"
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/02-quintero-puchuncavi-metales-pesados-suelos.md",
+        "slug": "quintero-puchuncavi-metales-pesados-suelos",
+        "url": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
+        "title": "¿Por qué persisten los metales pesados en los suelos de Quintero y Puchuncaví tras el cierre de Ventanas?",
+        "meta_description": "Qué revela la geoquímica ambiental sobre arsénico, cobre, plomo y zinc en los suelos de Quintero y Puchuncaví después del cierre de la Fundición Ventanas en 2023.",
+        "category": "Geoquímica Ambiental",
+        "word_count": 1321,
+        "faq": [
+          {
+            "question": "¿Por qué los metales pesados no desaparecen del suelo al cerrar una fundición?",
+            "answer": "Porque los metales son elementos químicos que no se biodegradan. Aunque cesen las emisiones al aire, permanecen adsorbidos en arcillas, óxidos y materia orgánica del suelo durante décadas si no se remueven o estabilizan."
+          },
+          {
+            "question": "¿Qué metales han sido más estudiados en los suelos de Quintero y Puchuncaví?",
+            "answer": "Los estudios científicos en la zona se han enfocado especialmente en arsénico (As), cobre (Cu), plomo (Pb), zinc (Zn) y cadmio (Cd), debido a su acumulación histórica cerca del Complejo Industrial Ventanas."
+          },
+          {
+            "question": "¿Basta con medir la concentración total de un metal en el suelo?",
+            "answer": "No siempre. Dos suelos con la misma concentración total pueden presentar riesgos muy distintos según el pH, la materia orgánica y la forma química (biodisponible o inmóvil) en que se encuentre el metal."
+          },
+          {
+            "question": "¿Se puede distinguir si el plomo o el arsénico de un suelo son naturales o industriales?",
+            "answer": "Sí. Combinando perfiles de profundidad, razones de elementos traza e isótopos estables o radiogénicos (como los isótopos de plomo), es posible separar el fondo geológico natural de los aportes industriales."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Por qué persisten los metales pesados en los suelos de Quintero y Puchuncaví tras el cierre de Ventanas?",
+            "description": "Qué revela la geoquímica ambiental sobre arsénico, cobre, plomo y zinc en los suelos de Quintero y Puchuncaví después del cierre de la Fundición Ventanas en 2023.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Por qué los metales pesados no desaparecen del suelo al cerrar una fundición?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Porque los metales son elementos químicos que no se biodegradan. Aunque cesen las emisiones al aire, permanecen adsorbidos en arcillas, óxidos y materia orgánica del suelo durante décadas si no se remueven o estabilizan."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué metales han sido más estudiados en los suelos de Quintero y Puchuncaví?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los estudios científicos en la zona se han enfocado especialmente en arsénico (As), cobre (Cu), plomo (Pb), zinc (Zn) y cadmio (Cd), debido a su acumulación histórica cerca del Complejo Industrial Ventanas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Basta con medir la concentración total de un metal en el suelo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No siempre. Dos suelos con la misma concentración total pueden presentar riesgos muy distintos según el pH, la materia orgánica y la forma química (biodisponible o inmóvil) en que se encuentre el metal."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Se puede distinguir si el plomo o el arsénico de un suelo son naturales o industriales?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Combinando perfiles de profundidad, razones de elementos traza e isótopos estables o radiogénicos (como los isótopos de plomo), es posible separar el fondo geológico natural de los aportes industriales."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.sciencedirect.com/science/article/abs/pii/S0269749119338606",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0269749116305693",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0045653515302745",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969719338653",
+          "https://www.gob.cl/noticias/autoridades-participan-del-cierre-de-fundicion-ventanas-conozca-el-plan-de-40-acciones-que-impulsara-el-gobierno-para-concon-quintero-y-puchuncavi/",
+          "https://apnews.com/article/891b345089684e27888f094de33c5a78"
+        ]
+      },
+      "en": {
+        "file": "en/02-quintero-puchuncavi-heavy-metals-soils.md",
+        "slug": "quintero-puchuncavi-heavy-metals-soils",
+        "url": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/",
+        "title": "Why Do Heavy Metals Persist in Quintero-Puchuncaví Soils After the Ventanas Smelter Closure?",
+        "meta_description": "What peer-reviewed environmental geochemistry reveals about arsenic, copper, lead, and zinc in Quintero-Puchuncaví soils following Codelco's 2023 Ventanas smelter closure.",
+        "category": "Environmental Geochemistry",
+        "word_count": 1075,
+        "faq": [
+          {
+            "question": "Why don't heavy metals disappear from soil once a smelter closes?",
+            "answer": "Metals are chemical elements that cannot biodegrade. Even after air emissions stop, they remain bound to soil clays, oxides, and organic matter for decades unless physically removed or chemically stabilized."
+          },
+          {
+            "question": "Which metals are most studied in Quintero-Puchuncaví soils?",
+            "answer": "Peer-reviewed geochemical studies have focused particularly on arsenic (As), copper (Cu), lead (Pb), zinc (Zn), and cadmium (Cd) near the Ventanas Industrial Complex."
+          },
+          {
+            "question": "Is total soil metal concentration enough to determine health or agricultural risk?",
+            "answer": "Not by itself. Two soils with identical total concentrations can pose very different risks depending on pH, organic matter, and whether the metal is chemically locked in minerals or bioavailable."
+          },
+          {
+            "question": "Can geochemistry distinguish natural background metals from industrial fallout?",
+            "answer": "Yes. Combining soil depth profiles, immobile reference elements, and isotopic tracers (such as lead isotopes) allows scientists to separate natural geological background from industrial deposition."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Why Do Heavy Metals Persist in Quintero-Puchuncaví Soils After the Ventanas Smelter Closure?",
+            "description": "What peer-reviewed environmental geochemistry reveals about arsenic, copper, lead, and zinc in Quintero-Puchuncaví soils following Codelco's 2023 Ventanas smelter closure.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Why don't heavy metals disappear from soil once a smelter closes?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Metals are chemical elements that cannot biodegrade. Even after air emissions stop, they remain bound to soil clays, oxides, and organic matter for decades unless physically removed or chemically stabilized."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which metals are most studied in Quintero-Puchuncaví soils?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Peer-reviewed geochemical studies have focused particularly on arsenic (As), copper (Cu), lead (Pb), zinc (Zn), and cadmium (Cd) near the Ventanas Industrial Complex."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is total soil metal concentration enough to determine health or agricultural risk?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not by itself. Two soils with identical total concentrations can pose very different risks depending on pH, organic matter, and whether the metal is chemically locked in minerals or bioavailable."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can geochemistry distinguish natural background metals from industrial fallout?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Combining soil depth profiles, immobile reference elements, and isotopic tracers (such as lead isotopes) allows scientists to separate natural geological background from industrial deposition."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.sciencedirect.com/science/article/abs/pii/S0269749119338606",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0269749116305693",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0045653515302745",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969719338653",
+          "https://www.gob.cl/noticias/autoridades-participan-del-cierre-de-fundicion-ventanas-conozca-el-plan-de-40-acciones-que-impulsara-el-gobierno-para-concon-quintero-y-puchuncavi/",
+          "https://apnews.com/article/891b345089684e27888f094de33c5a78"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/03-salar-de-atacama-litio-hidrogeologia-salmueras.md",
+        "slug": "salar-de-atacama-litio-hidrogeologia-salmueras",
+        "url": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
+        "title": "¿Cómo funciona la hidrogeología del Salar de Atacama y por qué importa para la extracción de litio?",
+        "meta_description": "Explicación hidrogeológica del Salar de Atacama: cómo interactúan las salmueras ricas en litio con el agua dulce marginal, qué muestran los modelos científicos y el rol de los isótopos.",
+        "category": "Hidrogeología y Litio",
+        "word_count": 1173,
+        "faq": [
+          {
+            "question": "¿La salmuera de litio del Salar de Atacama es agua potable?",
+            "answer": "No. La salmuera del núcleo es un fluido hipersalino con altísimas concentraciones de sales disueltas y una densidad muy superior a la del agua de mar, por lo que no es apta para consumo humano ni riego."
+          },
+          {
+            "question": "¿Entonces por qué preocupa el bombeo de salmuera respecto al agua dulce?",
+            "answer": "Porque en una cuenca cerrada, el núcleo de salmuera y los acuíferos de agua dulce de los bordes están conectados hidráulicamente a través de una zona de mezcla controlada por densidad. Un bombeo excesivo en el núcleo puede modificar los gradientes y afectar el equilibrio de las lagunas marginales."
+          },
+          {
+            "question": "¿Cómo se origina el litio en el Salar de Atacama?",
+            "answer": "Se origina por la meteorización de rocas volcánicas andinas y aportes hidrotermales en la cuenca, seguidos de millones de años de concentración por evaporación en un ambiente hiperárido sin salida al mar."
+          },
+          {
+            "question": "¿Qué aportan los isótopos del agua al monitoreo del salar?",
+            "answer": "Los isótopos estables de oxígeno e hidrógeno (δ¹⁸O y δ²H) permiten identificar el origen del agua, cuantificar el grado de evaporación y detectar mezclas entre agua dulce cordillerana y salmuera."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Cómo funciona la hidrogeología del Salar de Atacama y por qué importa para la extracción de litio?",
+            "description": "Explicación hidrogeológica del Salar de Atacama: cómo interactúan las salmueras ricas en litio con el agua dulce marginal, qué muestran los modelos científicos y el rol de los isótopos.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿La salmuera de litio del Salar de Atacama es agua potable?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. La salmuera del núcleo es un fluido hipersalino con altísimas concentraciones de sales disueltas y una densidad muy superior a la del agua de mar, por lo que no es apta para consumo humano ni riego."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Entonces por qué preocupa el bombeo de salmuera respecto al agua dulce?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Porque en una cuenca cerrada, el núcleo de salmuera y los acuíferos de agua dulce de los bordes están conectados hidráulicamente a través de una zona de mezcla controlada por densidad. Un bombeo excesivo en el núcleo puede modificar los gradientes y afectar el equilibrio de las lagunas marginales."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se origina el litio en el Salar de Atacama?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se origina por la meteorización de rocas volcánicas andinas y aportes hidrotermales en la cuenca, seguidos de millones de años de concentración por evaporación en un ambiente hiperárido sin salida al mar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué aportan los isótopos del agua al monitoreo del salar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los isótopos estables de oxígeno e hidrógeno (δ¹⁸O y δ²H) permiten identificar el origen del agua, cuantificar el grado de evaporación y detectar mezclas entre agua dulce cordillerana y salmuera."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0048969718336350",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969719356001",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969720334793",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0169136820310684"
+        ]
+      },
+      "en": {
+        "file": "en/03-salar-de-atacama-lithium-hydrogeology-brines.md",
+        "slug": "salar-de-atacama-lithium-hydrogeology-brines",
+        "url": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/",
+        "title": "How Does Salar de Atacama Hydrogeology Work—and Why Does It Matter for Lithium Extraction?",
+        "meta_description": "Hydrogeology of Chile's Salar de Atacama explained: how dense lithium brines interact with marginal freshwater, what peer-reviewed models show, and how isotopes help monitor the basin.",
+        "category": "Hydrogeology & Lithium",
+        "word_count": 906,
+        "faq": [
+          {
+            "question": "Is lithium brine from the Salar de Atacama drinkable freshwater?",
+            "answer": "No. Nucleus brine is a hypersaline fluid with dissolved salt concentrations far exceeding seawater, making it completely unsuitable for drinking or agricultural irrigation."
+          },
+          {
+            "question": "If brine isn't freshwater, why does brine pumping affect freshwater debates?",
+            "answer": "Because in a closed basin, the dense brine nucleus and marginal freshwater aquifers are hydraulically connected across a density-controlled mixing zone. Excessive brine drawdown can shift that interface and influence marginal lagoons."
+          },
+          {
+            "question": "Where does the lithium in the Salar de Atacama come from?",
+            "answer": "It originates from the weathering of surrounding Andean volcanic rocks and hydrothermal inputs, concentrated over millions of years by extreme evaporation in a closed basin."
+          },
+          {
+            "question": "What do water isotopes tell us in a salt flat basin?",
+            "answer": "Stable oxygen and hydrogen isotopes (δ¹⁸O and δ²H) trace water origin, quantify evaporation intensity, and detect mixing between fresh mountain recharge and hypersaline brine."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How Does Salar de Atacama Hydrogeology Work—and Why Does It Matter for Lithium Extraction?",
+            "description": "Hydrogeology of Chile's Salar de Atacama explained: how dense lithium brines interact with marginal freshwater, what peer-reviewed models show, and how isotopes help monitor the basin.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is lithium brine from the Salar de Atacama drinkable freshwater?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nucleus brine is a hypersaline fluid with dissolved salt concentrations far exceeding seawater, making it completely unsuitable for drinking or agricultural irrigation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "If brine isn't freshwater, why does brine pumping affect freshwater debates?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Because in a closed basin, the dense brine nucleus and marginal freshwater aquifers are hydraulically connected across a density-controlled mixing zone. Excessive brine drawdown can shift that interface and influence marginal lagoons."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where does the lithium in the Salar de Atacama come from?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It originates from the weathering of surrounding Andean volcanic rocks and hydrothermal inputs, concentrated over millions of years by extreme evaporation in a closed basin."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What do water isotopes tell us in a salt flat basin?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Stable oxygen and hydrogen isotopes (δ¹⁸O and δ²H) trace water origin, quantify evaporation intensity, and detect mixing between fresh mountain recharge and hypersaline brine."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0048969718336350",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969719356001",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0048969720334793",
+          "https://www.sciencedirect.com/science/article/abs/pii/S0169136820310684"
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/04-relaves-mineros-chile-catastro-sernageomin.md",
+        "slug": "relaves-mineros-chile-catastro-sernageomin",
+        "url": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
+        "title": "¿Cuántos relaves mineros hay en Chile en 2026 y qué riesgos geoquímicos representan?",
+        "meta_description": "Cifras actualizadas del catastro 2026 de Sernageomin: 839 depósitos de relaves en Chile, distribución regional, estado de operación y riesgos geoquímicos como el drenaje ácido.",
+        "category": "Minería y Geoquímica",
+        "word_count": 1102,
+        "faq": [
+          {
+            "question": "¿Cuántos depósitos de relaves mineros existen en Chile según Sernageomin?",
+            "answer": "El catastro 2026 de Sernageomin registra 839 depósitos de relaves en todo el país, de los cuales 348 figuran como abandonados, 331 como inactivos y 130 como activos."
+          },
+          {
+            "question": "¿Qué región de Chile concentra más relaves mineros?",
+            "answer": "La Región de Coquimbo concentra 423 depósitos (50,4 % del total nacional), seguida por Atacama con 203 (24,2 %). Juntas suman casi tres cuartas partes de los relaves del país."
+          },
+          {
+            "question": "¿Qué es el drenaje ácido de mina en un relave?",
+            "answer": "Es el proceso químico y microbiológico por el cual los sulfuros presentes en el relave se oxidan al contacto con el aire y el agua, generando soluciones ácidas capaces de disolver y movilizar metales pesados hacia suelos y cursos de agua."
+          },
+          {
+            "question": "¿Los relaves en zonas secas también generan riesgos ambientales?",
+            "answer": "Sí. Aunque haya poca lluvia, la evaporación concentra sales metálicas en la superficie que el viento puede dispersar como material particulado, y lluvias esporádicas intensas pueden disolver rápidamente esas costras salinas."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Cuántos relaves mineros hay en Chile en 2026 y qué riesgos geoquímicos representan?",
+            "description": "Cifras actualizadas del catastro 2026 de Sernageomin: 839 depósitos de relaves en Chile, distribución regional, estado de operación y riesgos geoquímicos como el drenaje ácido.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cuántos depósitos de relaves mineros existen en Chile según Sernageomin?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El catastro 2026 de Sernageomin registra 839 depósitos de relaves en todo el país, de los cuales 348 figuran como abandonados, 331 como inactivos y 130 como activos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué región de Chile concentra más relaves mineros?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La Región de Coquimbo concentra 423 depósitos (50,4 % del total nacional), seguida por Atacama con 203 (24,2 %). Juntas suman casi tres cuartas partes de los relaves del país."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué es el drenaje ácido de mina en un relave?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Es el proceso químico y microbiológico por el cual los sulfuros presentes en el relave se oxidan al contacto con el aire y el agua, generando soluciones ácidas capaces de disolver y movilizar metales pesados hacia suelos y cursos de agua."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Los relaves en zonas secas también generan riesgos ambientales?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Aunque haya poca lluvia, la evaporación concentra sales metálicas en la superficie que el viento puede dispersar como material particulado, y lluvias esporádicas intensas pueden disolver rápidamente esas costras salinas."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://latendencia.cl/relaves-mineros-en-chile-cuantos-hay-y-donde-estan-por-region/",
+          "https://www.emol.com/noticias/Nacional/2026/12/25/1220975/ubicacion-relaves-mineros.html",
+          "https://www.sernageomin.cl/sernageomin-presenta-registro-geoquimico-de-los-depositos-de-relaves/",
+          "https://doi.org/10.1016/j.apgeochem.2015.02.008",
+          "https://doi.org/10.1021/es040093a",
+          "https://doi.org/10.1021/es061654w"
+        ]
+      },
+      "en": {
+        "file": "en/04-mining-tailings-chile-sernageomin-cadastre.md",
+        "slug": "mining-tailings-chile-sernageomin-cadastre",
+        "url": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/",
+        "title": "How Many Mining Tailings Deposits Exist in Chile in 2026—and What Geochemical Risks Do They Pose?",
+        "meta_description": "Updated 2026 Sernageomin cadastre figures: 839 mining tailings deposits in Chile, regional distribution, operational status, and geochemical risks like acid mine drainage.",
+        "category": "Mining & Geochemistry",
+        "word_count": 912,
+        "faq": [
+          {
+            "question": "How many mining tailings deposits are in Chile according to Sernageomin?",
+            "answer": "Sernageomin's 2026 cadastre lists 839 tailings deposits nationwide: 348 abandoned, 331 inactive, 130 active, 17 under construction, 11 removed, and 2 under review."
+          },
+          {
+            "question": "Which region of Chile has the most tailings deposits?",
+            "answer": "The Coquimbo Region has 423 deposits (50.4% of Chile's total), followed by Atacama with 203 (24.2%). Together they account for nearly 75% of all deposits."
+          },
+          {
+            "question": "What is acid mine drainage in tailings?",
+            "answer": "It is the chemical and microbial oxidation of sulfide minerals exposed to air and water, generating acidic solutions that dissolve and mobilize heavy metals into soils and waterways."
+          },
+          {
+            "question": "Do tailings in dry desert climates still pose environmental risks?",
+            "answer": "Yes. Evaporation concentrates metal-bearing salt crusts at the surface that can become windblown dust or flush rapidly into drainage channels during episodic intense rainstorms."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How Many Mining Tailings Deposits Exist in Chile in 2026—and What Geochemical Risks Do They Pose?",
+            "description": "Updated 2026 Sernageomin cadastre figures: 839 mining tailings deposits in Chile, regional distribution, operational status, and geochemical risks like acid mine drainage.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How many mining tailings deposits are in Chile according to Sernageomin?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sernageomin's 2026 cadastre lists 839 tailings deposits nationwide: 348 abandoned, 331 inactive, 130 active, 17 under construction, 11 removed, and 2 under review."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which region of Chile has the most tailings deposits?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Coquimbo Region has 423 deposits (50.4% of Chile's total), followed by Atacama with 203 (24.2%). Together they account for nearly 75% of all deposits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is acid mine drainage in tailings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is the chemical and microbial oxidation of sulfide minerals exposed to air and water, generating acidic solutions that dissolve and mobilize heavy metals into soils and waterways."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do tailings in dry desert climates still pose environmental risks?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Evaporation concentrates metal-bearing salt crusts at the surface that can become windblown dust or flush rapidly into drainage channels during episodic intense rainstorms."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://latendencia.cl/relaves-mineros-en-chile-cuantos-hay-y-donde-estan-por-region/",
+          "https://www.emol.com/noticias/Nacional/2026/12/25/1220975/ubicacion-relaves-mineros.html",
+          "https://www.sernageomin.cl/sernageomin-presenta-registro-geoquimico-de-los-depositos-de-relaves/",
+          "https://doi.org/10.1016/j.apgeochem.2015.02.008",
+          "https://doi.org/10.1021/es040093a",
+          "https://doi.org/10.1021/es061654w"
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/05-arsenico-norte-de-chile-origen-agua.md",
+        "slug": "arsenico-norte-de-chile-origen-agua",
+        "url": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
+        "title": "¿Por qué hay tanto arsénico en el agua del norte de Chile: origen geológico o minería?",
+        "meta_description": "Origen natural volcánico e hidrotermal versus minería en el arsénico de Antofagasta y el río Loa, la norma chilena NCh 409 (0,01 mg/L) y cómo la geoquímica distingue fuentes.",
+        "category": "Geoquímica del Agua",
+        "word_count": 1241,
+        "faq": [
+          {
+            "question": "¿El arsénico del norte de Chile es solo culpa de la minería?",
+            "answer": "No. Gran parte del arsénico en ríos como el Loa y el Camarones tiene un origen geológico natural vinculado al volcanismo andino y a fuentes geotermales, aunque la minería y las fundiciones pueden añadir o movilizar arsénico localmente."
+          },
+          {
+            "question": "¿Cuál es el límite legal de arsénico en el agua potable en Chile?",
+            "answer": "La norma chilena NCh 409 establece un límite máximo de 0,01 mg/L (equivalente a 10 microgramos por litro, µg/L), el mismo umbral recomendado por la Organización Mundial de la Salud."
+          },
+          {
+            "question": "¿Por qué el caso de Antofagasta (1958–1970) es tan citado en la ciencia mundial?",
+            "answer": "Porque el cambio abrupto de fuente de agua expuso a toda una ciudad a ~870 µg/L de arsénico durante doce años y luego la exposición cayó drásticamente al instalarse una planta de tratamiento en 1970, lo que permitió estudiar con precisión los efectos a largo plazo en la salud."
+          },
+          {
+            "question": "¿Cómo se distingue el arsénico natural del minero en un estudio ambiental?",
+            "answer": "Se combinan muestreos aguas arriba y aguas abajo con elementos acompañantes (como boro, litio, cobre y sulfato), especiación química e isótopos estables de agua y azufre."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Por qué hay tanto arsénico en el agua del norte de Chile: origen geológico o minería?",
+            "description": "Origen natural volcánico e hidrotermal versus minería en el arsénico de Antofagasta y el río Loa, la norma chilena NCh 409 (0,01 mg/L) y cómo la geoquímica distingue fuentes.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El arsénico del norte de Chile es solo culpa de la minería?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Gran parte del arsénico en ríos como el Loa y el Camarones tiene un origen geológico natural vinculado al volcanismo andino y a fuentes geotermales, aunque la minería y las fundiciones pueden añadir o movilizar arsénico localmente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es el límite legal de arsénico en el agua potable en Chile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La norma chilena NCh 409 establece un límite máximo de 0,01 mg/L (equivalente a 10 microgramos por litro, µg/L), el mismo umbral recomendado por la Organización Mundial de la Salud."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Por qué el caso de Antofagasta (1958–1970) es tan citado en la ciencia mundial?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Porque el cambio abrupto de fuente de agua expuso a toda una ciudad a ~870 µg/L de arsénico durante doce años y luego la exposición cayó drásticamente al instalarse una planta de tratamiento en 1970, lo que permitió estudiar con precisión los efectos a largo plazo en la salud."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se distingue el arsénico natural del minero en un estudio ambiental?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se combinan muestreos aguas arriba y aguas abajo con elementos acompañantes (como boro, litio, cobre y sulfato), especiación química e isótopos estables de agua y azufre."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/22949133/",
+          "https://pubmed.ncbi.nlm.nih.gov/29069505/",
+          "https://www.siss.gob.cl/589/w3-article-17577.html",
+          "https://www.depuralife.cl/wp-content/uploads/2020/06/N.Ch_.-N%C2%B0409-de-2005-Norma-de-Calidad-del-Agua-Potable.pdf",
+          "https://link.springer.com/chapter/10.1007/978-3-032-38152-1_11"
+        ]
+      },
+      "en": {
+        "file": "en/05-arsenic-northern-chile-sources-water.md",
+        "slug": "arsenic-northern-chile-sources-water",
+        "url": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/",
+        "title": "Why Is Arsenic So High in Northern Chile's Water: Natural Geology or Mining?",
+        "meta_description": "Natural Andean volcanism and hydrothermal enrichment versus mining in northern Chile's arsenic waters (Antofagasta & Loa River), Chile's NCh 409 standard (10 µg/L), and geochemical source tracing.",
+        "category": "Water Geochemistry",
+        "word_count": 902,
+        "faq": [
+          {
+            "question": "Is arsenic in northern Chile caused solely by mining?",
+            "answer": "No. Much of the arsenic in rivers such as the Loa and Camarones originates naturally from Andean volcanism and geothermal springs, though mining and smelting can add or remobilize arsenic locally."
+          },
+          {
+            "question": "What is Chile's legal drinking-water limit for arsenic?",
+            "answer": "Chilean standard NCh 409 sets a maximum concentration of 0.01 mg/L (10 µg/L), matching World Health Organization guidelines."
+          },
+          {
+            "question": "Why is Antofagasta's 1958–1970 arsenic episode so widely cited in science?",
+            "answer": "Because a sudden water-source switch exposed the city to ~870 µg/L for 12 years before treatment dropped levels in 1970, allowing researchers to quantify long-term cancer and respiratory risks decades later."
+          },
+          {
+            "question": "How can scientists separate natural arsenic from mining contamination?",
+            "answer": "By combining upstream/downstream sampling with co-occurring tracer elements (boron, lithium, copper, sulfate), arsenic speciation, and stable isotopes of water and sulfur."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Why Is Arsenic So High in Northern Chile's Water: Natural Geology or Mining?",
+            "description": "Natural Andean volcanism and hydrothermal enrichment versus mining in northern Chile's arsenic waters (Antofagasta & Loa River), Chile's NCh 409 standard (10 µg/L), and geochemical source tracing.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is arsenic in northern Chile caused solely by mining?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Much of the arsenic in rivers such as the Loa and Camarones originates naturally from Andean volcanism and geothermal springs, though mining and smelting can add or remobilize arsenic locally."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Chile's legal drinking-water limit for arsenic?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Chilean standard NCh 409 sets a maximum concentration of 0.01 mg/L (10 µg/L), matching World Health Organization guidelines."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why is Antofagasta's 1958–1970 arsenic episode so widely cited in science?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Because a sudden water-source switch exposed the city to ~870 µg/L for 12 years before treatment dropped levels in 1970, allowing researchers to quantify long-term cancer and respiratory risks decades later."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can scientists separate natural arsenic from mining contamination?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "By combining upstream/downstream sampling with co-occurring tracer elements (boron, lithium, copper, sulfate), arsenic speciation, and stable isotopes of water and sulfur."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/22949133/",
+          "https://pubmed.ncbi.nlm.nih.gov/29069505/",
+          "https://www.siss.gob.cl/589/w3-article-17577.html",
+          "https://www.depuralife.cl/wp-content/uploads/2020/06/N.Ch_.-N%C2%B0409-de-2005-Norma-de-Calidad-del-Agua-Potable.pdf",
+          "https://link.springer.com/chapter/10.1007/978-3-032-38152-1_11"
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/06-el-nino-chile-lluvias-megasequia.md",
+        "slug": "el-nino-chile-lluvias-megasequia",
+        "url": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
+        "title": "¿Cómo cambia El Niño las lluvias, la megasequía y el agua en Chile — y qué mostró el evento de 2026?",
+        "meta_description": "Cómo el fenómeno El Niño (ENOS) altera las lluvias en Chile central y la Patagonia, qué dejó el Niño histórico de 2026 según el CR2 y por qué un año lluvioso no termina la tendencia de aridificación.",
+        "category": "Clima y Recursos Hídricos",
+        "word_count": 1285,
+        "faq": [
+          {
+            "question": "¿El Niño siempre trae más lluvia a todo Chile?",
+            "answer": "No. Históricamente, El Niño tiende a aumentar las precipitaciones invernales en Chile central (entre Coquimbo y Biobío), pero suele asociarse con condiciones más secas en el extremo sur y la Patagonia."
+          },
+          {
+            "question": "¿Por qué el evento de El Niño de 2026 generó tantos daños?",
+            "answer": "Porque combinó tormentas persistentes a partir de mediados de julio con lluvias extendidas hasta el Norte Chico y Atacama, provocando daños estimados en US$ 1.200 millones solo en infraestructura pública según cifras del MOP citadas por el CR2."
+          },
+          {
+            "question": "¿Los años lluviosos recientes significan que se acabó la sequía en Chile central?",
+            "answer": "No necesariamente. Si bien 2023, 2024 y 2026 dieron un respiro importante a embalses y lagunas, el CR2 advierte que la tendencia de fondo hacia un Chile central más cálido y seco continúa vigente."
+          },
+          {
+            "question": "¿Cómo ayuda la ciencia isotópica a estudiar El Niño y la recarga de agua?",
+            "answer": "Los isótopos estables de oxígeno e hidrógeno (δ¹⁸O y δ²H) registran la firma de cada tormenta y permiten medir qué proporción de las lluvias de El Niño realmente recarga los acuíferos frente a lo que se pierde por escorrentía o evaporación."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Cómo cambia El Niño las lluvias, la megasequía y el agua en Chile — y qué mostró el evento de 2026?",
+            "description": "Cómo el fenómeno El Niño (ENOS) altera las lluvias en Chile central y la Patagonia, qué dejó el Niño histórico de 2026 según el CR2 y por qué un año lluvioso no termina la tendencia de aridificación.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El Niño siempre trae más lluvia a todo Chile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Históricamente, El Niño tiende a aumentar las precipitaciones invernales en Chile central (entre Coquimbo y Biobío), pero suele asociarse con condiciones más secas en el extremo sur y la Patagonia."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Por qué el evento de El Niño de 2026 generó tantos daños?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Porque combinó tormentas persistentes a partir de mediados de julio con lluvias extendidas hasta el Norte Chico y Atacama, provocando daños estimados en US$ 1.200 millones solo en infraestructura pública según cifras del MOP citadas por el CR2."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Los años lluviosos recientes significan que se acabó la sequía en Chile central?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No necesariamente. Si bien 2023, 2024 y 2026 dieron un respiro importante a embalses y lagunas, el CR2 advierte que la tendencia de fondo hacia un Chile central más cálido y seco continúa vigente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo ayuda la ciencia isotópica a estudiar El Niño y la recarga de agua?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los isótopos estables de oxígeno e hidrógeno (δ¹⁸O y δ²H) registran la firma de cada tormenta y permiten medir qué proporción de las lluvias de El Niño realmente recarga los acuíferos frente a lo que se pierde por escorrentía o evaporación."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.cr2.cl/un-nino-historico-un-verano-extremo/",
+          "https://www.cr2.cl/reportaje-cr2-las-recientes-lluvias-anuncian-el-fin-de-la-megasequia/",
+          "https://www.cr2.cl/analisis-cr2-los-bronces-y-los-deshielos-de-2026-condiciones-hidrometeorologicas-excepcionales/",
+          "https://doi.org/10.1002/joc.6219",
+          "https://www.jstor.org/stable/26249548"
+        ]
+      },
+      "en": {
+        "file": "en/06-el-nino-chile-rainfall-megadrought.md",
+        "slug": "el-nino-chile-rainfall-megadrought",
+        "url": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/",
+        "title": "How Does El Niño Reshape Chile's Rainfall and Megadrought—and What Did the 2026 Event Reveal?",
+        "meta_description": "How ENSO (El Niño) transforms rainfall across Central Chile and Patagonia, what CR2 reported during the historic 2026 El Niño, and why wet years do not erase long-term drying.",
+        "category": "Climate & Water Resources",
+        "word_count": 961,
+        "faq": [
+          {
+            "question": "Does El Niño bring more rain to all of Chile?",
+            "answer": "No. Historically, El Niño increases winter rainfall across Central Chile (roughly Coquimbo to Biobío) but often brings drier conditions to far-southern Chile and Patagonia."
+          },
+          {
+            "question": "Why did the 2026 El Niño cause so much damage?",
+            "answer": "Persistent storms starting in mid-July extended unusually far north into Coquimbo and Atacama, causing an estimated US$1.2 billion in public-infrastructure damage alone according to MOP figures cited by CR2."
+          },
+          {
+            "question": "Have recent wet winters ended Central Chile's drought?",
+            "answer": "Not permanently. Although 2023, 2024, and 2026 replenished key reservoirs and lagoons, CR2 researchers note that the long-term warming and drying trend in Central Chile remains active."
+          },
+          {
+            "question": "How do stable isotopes help study El Niño and water recharge?",
+            "answer": "Stable oxygen and hydrogen isotopes (δ¹⁸O and δ²H) capture the signature of storm systems and measure what fraction of El Niño precipitation actually recharges groundwater aquifers."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How Does El Niño Reshape Chile's Rainfall and Megadrought—and What Did the 2026 Event Reveal?",
+            "description": "How ENSO (El Niño) transforms rainfall across Central Chile and Patagonia, what CR2 reported during the historic 2026 El Niño, and why wet years do not erase long-term drying.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does El Niño bring more rain to all of Chile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Historically, El Niño increases winter rainfall across Central Chile (roughly Coquimbo to Biobío) but often brings drier conditions to far-southern Chile and Patagonia."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why did the 2026 El Niño cause so much damage?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Persistent storms starting in mid-July extended unusually far north into Coquimbo and Atacama, causing an estimated US$1.2 billion in public-infrastructure damage alone according to MOP figures cited by CR2."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Have recent wet winters ended Central Chile's drought?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not permanently. Although 2023, 2024, and 2026 replenished key reservoirs and lagoons, CR2 researchers note that the long-term warming and drying trend in Central Chile remains active."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do stable isotopes help study El Niño and water recharge?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Stable oxygen and hydrogen isotopes (δ¹⁸O and δ²H) capture the signature of storm systems and measure what fraction of El Niño precipitation actually recharges groundwater aquifers."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://www.cr2.cl/un-nino-historico-un-verano-extremo/",
+          "https://www.cr2.cl/reportaje-cr2-las-recientes-lluvias-anuncian-el-fin-de-la-megasequia/",
+          "https://www.cr2.cl/analisis-cr2-los-bronces-y-los-deshielos-de-2026-condiciones-hidrometeorologicas-excepcionales/",
+          "https://doi.org/10.1002/joc.6219",
+          "https://www.jstor.org/stable/26249548"
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "publish_date": "2026-12-27",
+      "author": {
+        "name": "Dr. Marcos Salas-Saavedra",
+        "jobTitle": "PhD in Geochemistry, Founder of SPICe Lab",
+        "url": "https://spicelab.cl/equipo/",
+        "sameAs": [
+          "https://scholar.google.com/citations?user=skWigjoAAAAJ"
+        ]
+      },
+      "es": {
+        "file": "es/07-megasequia-glaciares-andinos-isotopos-agua.md",
+        "slug": "megasequia-glaciares-andinos-isotopos-agua",
+        "url": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
+        "hreflang_alternate": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
+        "title": "¿Cuánto aportan los glaciares andinos al agua de Chile central y qué revelan los isótopos?",
+        "meta_description": "Datos del Inventario Público de Glaciares 2022 de la DGA (26.169 glaciares), pérdida de masa andina según Dussaillant et al. (2019) y cómo los isótopos del agua separan nieve, glaciar y agua subterránea.",
+        "category": "Hidrología Isotópica y Glaciares",
+        "word_count": 1071,
+        "faq": [
+          {
+            "question": "¿Cuántos glaciares existen en Chile según el inventario oficial?",
+            "answer": "El Inventario Público de Glaciares 2022 de la DGA registró 26.169 glaciares en Chile continental, con una superficie de 21.009,8 km² y un equivalente en agua estimado de 2.301,5 km³."
+          },
+          {
+            "question": "¿Por qué el inventario de 2022 registró más glaciares que el de 2014?",
+            "answer": "Principalmente por dos razones señaladas por la DGA: el uso de imágenes satelitales de mejor resolución y la fragmentación de glaciares más grandes en cuerpos de hielo más pequeños al retroceder."
+          },
+          {
+            "question": "¿Cuánta masa pierden los glaciares de los Andes?",
+            "answer": "Según Dussaillant et al. (2019) en *Nature Geoscience*, entre 2000 y 2018 los glaciares andinos perdieron en conjunto un promedio de 22,9 ± 5,9 gigatoneladas por año."
+          },
+          {
+            "question": "¿Qué miden los isótopos estables del agua en un río de montaña?",
+            "answer": "Miden las proporciones naturales de oxígeno-18 (δ¹⁸O) y deuterio (δ²H) en el agua, lo que permite estimar qué porcentaje del caudal proviene de nieve estacional, derretimiento glaciar o agua subterránea."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "¿Cuánto aportan los glaciares andinos al agua de Chile central y qué revelan los isótopos?",
+            "description": "Datos del Inventario Público de Glaciares 2022 de la DGA (26.169 glaciares), pérdida de masa andina según Dussaillant et al. (2019) y cómo los isótopos del agua separan nieve, glaciar y agua subterránea.",
+            "inLanguage": "es-CL",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/equipo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cuántos glaciares existen en Chile según el inventario oficial?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El Inventario Público de Glaciares 2022 de la DGA registró 26.169 glaciares en Chile continental, con una superficie de 21.009,8 km² y un equivalente en agua estimado de 2.301,5 km³."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Por qué el inventario de 2022 registró más glaciares que el de 2014?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Principalmente por dos razones señaladas por la DGA: el uso de imágenes satelitales de mejor resolución y la fragmentación de glaciares más grandes en cuerpos de hielo más pequeños al retroceder."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánta masa pierden los glaciares de los Andes?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Según Dussaillant et al. (2019) en *Nature Geoscience*, entre 2000 y 2018 los glaciares andinos perdieron en conjunto un promedio de 22,9 ± 5,9 gigatoneladas por año."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué miden los isótopos estables del agua en un río de montaña?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Miden las proporciones naturales de oxígeno-18 (δ¹⁸O) y deuterio (δ²H) en el agua, lo que permite estimar qué porcentaje del caudal proviene de nieve estacional, derretimiento glaciar o agua subterránea."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://dga.mop.gob.cl/direccion-general-de-aguas-del-mop-registro-26-169-glaciares-en-su-inventario-publico-2022/",
+          "https://www.nature.com/articles/s41561-019-0432-5",
+          "https://doi.org/10.5194/HESS-17-1035-2013",
+          "https://doi.org/10.1002/joc.6219"
+        ]
+      },
+      "en": {
+        "file": "en/07-central-chile-megadrought-andean-glaciers-isotopes.md",
+        "slug": "central-chile-megadrought-andean-glaciers-isotopes",
+        "url": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
+        "hreflang_alternate": "https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/",
+        "title": "How Much Do Andean Glaciers Contribute to Central Chile's Water—and What Do Isotopes Reveal?",
+        "meta_description": "Official DGA 2022 glacier inventory (26,169 glaciers), Andean ice loss from Dussaillant et al. (2019), and how stable water isotopes separate snowmelt, glacier melt, and groundwater.",
+        "category": "Isotope Hydrology & Glaciers",
+        "word_count": 850,
+        "faq": [
+          {
+            "question": "How many glaciers are in Chile according to the official inventory?",
+            "answer": "The DGA's 2022 Public Glacier Inventory recorded 26,169 glaciers in continental Chile covering 21,009.8 km², with an estimated water equivalent of 2,301.5 km³."
+          },
+          {
+            "question": "Why did the 2022 inventory list more glaciers than in 2014?",
+            "answer": "Per the DGA, two factors explain the higher count: higher-resolution satellite imagery and the fragmentation of larger retreating glaciers into multiple smaller ice bodies."
+          },
+          {
+            "question": "How much ice are Andean glaciers losing each year?",
+            "answer": "According to Dussaillant et al. (2019) in *Nature Geoscience*, Andean glaciers lost an average of 22.9 ± 5.9 gigatons per year between 2000 and 2018."
+          },
+          {
+            "question": "What do stable water isotopes measure in a mountain river?",
+            "answer": "They measure natural ratios of oxygen-18 (δ¹⁸O) and deuterium (δ²H), allowing hydrologists to separate seasonal snowmelt, glacier ice melt, and groundwater contributions."
+          }
+        ],
+        "json_ld": {
+          "article": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "How Much Do Andean Glaciers Contribute to Central Chile's Water—and What Do Isotopes Reveal?",
+            "description": "Official DGA 2022 glacier inventory (26,169 glaciers), Andean ice loss from Dussaillant et al. (2019), and how stable water isotopes separate snowmelt, glacier melt, and groundwater.",
+            "inLanguage": "en",
+            "datePublished": "2026-12-27",
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Marcos Salas-Saavedra",
+              "url": "https://spicelab.cl/en/team/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "SPICe Lab",
+              "url": "https://spicelab.cl/en/"
+            }
+          },
+          "faq_page": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How many glaciers are in Chile according to the official inventory?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The DGA's 2022 Public Glacier Inventory recorded 26,169 glaciers in continental Chile covering 21,009.8 km², with an estimated water equivalent of 2,301.5 km³."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why did the 2022 inventory list more glaciers than in 2014?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Per the DGA, two factors explain the higher count: higher-resolution satellite imagery and the fragmentation of larger retreating glaciers into multiple smaller ice bodies."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much ice are Andean glaciers losing each year?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "According to Dussaillant et al. (2019) in *Nature Geoscience*, Andean glaciers lost an average of 22.9 ± 5.9 gigatons per year between 2000 and 2018."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What do stable water isotopes measure in a mountain river?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "They measure natural ratios of oxygen-18 (δ¹⁸O) and deuterium (δ²H), allowing hydrologists to separate seasonal snowmelt, glacier ice melt, and groundwater contributions."
+                }
+              }
+            ]
+          }
+        },
+        "verified_sources": [
+          "https://dga.mop.gob.cl/direccion-general-de-aguas-del-mop-registro-26-169-glaciares-en-su-inventario-publico-2022/",
+          "https://www.nature.com/articles/s41561-019-0432-5",
+          "https://doi.org/10.5194/HESS-17-1035-2013",
+          "https://doi.org/10.1002/joc.6219"
+        ]
+      }
+    }
+  ]
+}

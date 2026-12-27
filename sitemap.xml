@@ -1,18 +1,264 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url><loc>https://spicelab.cl/</loc></url>
-  <url><loc>https://spicelab.cl/about/</loc></url>
-  <url><loc>https://spicelab.cl/services/</loc></url>
-  <url><loc>https://spicelab.cl/projects/</loc></url>
-  <url><loc>https://spicelab.cl/samples/</loc></url>
-  <url><loc>https://spicelab.cl/contact/</loc></url>
-
-  <url><loc>https://spicelab.cl/es/</loc></url>
-  <url><loc>https://spicelab.cl/es/acerca-de/</loc></url>
-  <url><loc>https://spicelab.cl/es/servicios/</loc></url>
-  <url><loc>https://spicelab.cl/es/proyectos/</loc></url>
-  <url><loc>https://spicelab.cl/es/muestras/</loc></url>
-  <url><loc>https://spicelab.cl/es/contacto/</loc></url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://spicelab.cl/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/acerca-de/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/acerca-de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/acerca-de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/acerca-de/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/about/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/acerca-de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/acerca-de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/acerca-de/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/equipo/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/equipo/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/team/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/equipo/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/servicios/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/servicios/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/services/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/servicios/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/proyectos/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/proyectos/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/projects/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/proyectos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/proyectos/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/muestras/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/muestras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/muestras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/samples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/muestras/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/samples/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/muestras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/muestras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/samples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/muestras/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/contacto/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/contacto/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/contact/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/contacto/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/newsletter/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/newsletter/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/newsletter/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/newsletter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/newsletter/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/profitable-garden-35/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/mapocho-los-bronces-geochemistry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/mapocho-los-bronces-geoquimica/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/quintero-puchuncavi-heavy-metals-soils/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/quintero-puchuncavi-metales-pesados-suelos/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/salar-de-atacama-lithium-hydrogeology-brines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/salar-de-atacama-litio-hidrogeologia-salmueras/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/mining-tailings-chile-sernageomin-cadastre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/relaves-mineros-chile-catastro-sernageomin/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/arsenic-northern-chile-sources-water/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/arsenico-norte-de-chile-origen-agua/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/el-nino-chile-rainfall-megadrought/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/el-nino-chile-lluvias-megasequia/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+  </url>
+  <url>
+    <loc>https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spicelab.cl/en/journal/central-chile-megadrought-andean-glaciers-isotopes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spicelab.cl/bitacora/megasequia-glaciares-andinos-isotopos-agua/"/>
+  </url>
 </urlset>

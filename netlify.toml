@@ -1,5 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 # spicelab.cl is a static site. The repository root is the publish
 # directory (index.html, _headers, _redirects live here). No build step.
+# Bitácora/Journal HTML is generated locally with `npm run build:blog` and committed.
 [build]
   publish = "."
 
