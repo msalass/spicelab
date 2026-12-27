@@ -8,7 +8,8 @@
   },
   "scripts": {
     "sync": "node scripts/sync-knowledge.js",
-    "check": "node --check netlify/functions/chat.js && node --check scripts/sync-knowledge.js && node --check spice-widget.js && node scripts/sync-knowledge.js --check",
+    "build:blog": "node scripts/build-blog.mjs",
+    "check": "node --check netlify/functions/chat.js && node --check netlify/functions/submission-created.js && node --check scripts/sync-knowledge.js && node --check scripts/build-blog.mjs && node --check spice-widget.js && node scripts/sync-knowledge.js --check",
     "test": "node --test test/*.test.js"
   }
 }
