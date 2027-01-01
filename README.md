@@ -93,6 +93,6 @@ npm run build:blog  # regenera /bitacora, /en/journal, RSS y sitemap.xml
 npm run demo     # http://localhost:8888/  (?site=huerto|agro · ?nowa = sin botón WhatsApp)
 ```
 
-La bitácora científica bilingüe (Journal en inglés) vive en `content/blog/` (Markdown + `manifest.json`) y se publica en `/bitacora/` y `/en/journal/`. Como Netlify publica `.` sin build, hay que correr `npm run build:blog` y commitear el HTML generado. El newsletter de ciencia usa los formularios Netlify `newsletter-ciencia` y `science-newsletter`; `netlify/functions/submission-created.js` sincroniza esas altas a Brevo lista 7 cuando `BREVO_API_KEY` está definida en el sitio `spicelabchile`.
+La bitácora científica bilingüe (Journal en inglés) vive en `content/blog/` (Markdown + `manifest.json`) y se publica en `/bitacora/` y `/en/journal/`. El bloque de lecturas relacionadas hacia La Ciencia de SPICe Agro se define en `content/blog/agro-reading.json`. Como Netlify publica `.` sin build, hay que correr `npm run build:blog` y commitear el HTML generado. El newsletter de ciencia usa los formularios Netlify `newsletter-ciencia` y `science-newsletter`; `netlify/functions/submission-created.js` sincroniza esas altas a Brevo lista 7 cuando `BREVO_API_KEY` está definida en el sitio `spicelabchile`.
 
 Node 18+, cero dependencias. Nunca hagas commit de `.env`.

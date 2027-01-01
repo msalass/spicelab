@@ -72,6 +72,46 @@ describe("bilingual science journal build", () => {
     }
   });
 
+  it("adds related reading from SPICe Agro before the newsletter on 16 pages", () => {
+    const manifest = JSON.parse(read("content/blog/manifest.json"));
+    const agro = JSON.parse(read("content/blog/agro-reading.json"));
+    const pages = [
+      { rel: "bitacora/index.html", lang: "es", key: "index" },
+      { rel: "en/journal/index.html", lang: "en", key: "index" },
+      ...manifest.articles.flatMap((article) => [
+        { rel: `bitacora/${article.es.slug}/index.html`, lang: "es", key: article.id },
+        { rel: `en/journal/${article.en.slug}/index.html`, lang: "en", key: article.id },
+      ]),
+    ];
+    assert.equal(pages.length, 16);
+
+    let linkCount = 0;
+    for (const page of pages) {
+      const html = read(page.rel);
+      const copy = agro.pages[page.key][page.lang];
+      const blockMatch = html.match(/<section class="agro-reading">[\s\S]*?<\/section>/);
+      assert.ok(blockMatch, `missing agro-reading block in ${page.rel}`);
+      const block = blockMatch[0];
+      const newsletterAt = html.indexOf('<section class="newsletter-box"');
+      const blockAt = html.indexOf(block);
+      assert.ok(blockAt !== -1 && newsletterAt !== -1 && blockAt < newsletterAt, `${page.rel} block must precede newsletter`);
+      assert.match(block, new RegExp(copy.heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+      assert.match(block, new RegExp(copy.intro.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+      assert.match(block, new RegExp(copy.allLabel.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+      assert.match(block, new RegExp(`href="${agro.indexUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
+      assert.doesNotMatch(block, /nofollow/i);
+      for (const id of copy.linkIds) {
+        const link = agro.links[id];
+        assert.match(block, new RegExp(`href="${link.href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
+        assert.match(block, new RegExp(link.label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+      }
+      const hrefs = [...block.matchAll(/href="(https:\/\/agro\.spicelab\.cl\/[^"]+)"/g)].map((m) => m[1]);
+      assert.equal(hrefs.length, copy.linkIds.length + 1, `${page.rel} unexpected agro link count`);
+      linkCount += hrefs.length;
+    }
+    assert.equal(linkCount, 46);
+  });
+
   it("writes a sitemap of live URLs without outdated /about/ or /es/ entries", () => {
     const sitemap = read("sitemap.xml");
     assert.match(sitemap, /https:\/\/spicelab.cl\/bitacora\//);
