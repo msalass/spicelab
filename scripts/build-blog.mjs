@@ -11,6 +11,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://spicelab.cl";
 const MANIFEST_PATH = path.join(ROOT, "content/blog/manifest.json");
+const AGRO_READING_PATH = path.join(ROOT, "content/blog/agro-reading.json");
+const AGRO_READING = JSON.parse(fs.readFileSync(AGRO_READING_PATH, "utf8"));
 
 const RELATED = {
   "01": ["04", "05"],
@@ -437,6 +439,26 @@ function footerHtml(pack) {
 <script src="/spice-widget.js" defer data-site="spicelab"></script>`;
 }
 
+function agroReadingHtml(lang, pageKey) {
+  const page = AGRO_READING.pages[pageKey]?.[lang];
+  if (!page) {
+    throw new Error(`Missing agro reading copy for ${pageKey}/${lang}`);
+  }
+  const items = page.linkIds.map((id) => {
+    const link = AGRO_READING.links[id];
+    if (!link) throw new Error(`Unknown agro reading link id: ${id}`);
+    return `        <a href="${escapeHtml(link.href)}" lang="es">${escapeHtml(link.label)}</a>`;
+  });
+  return `<section class="agro-reading">
+        <h2>${escapeHtml(page.heading)}</h2>
+        <p>${escapeHtml(page.intro)}</p>
+        <div class="agro-reading-list">
+${items.join("\n")}
+        </div>
+        <p class="agro-reading-all"><a href="${escapeHtml(AGRO_READING.indexUrl)}">${escapeHtml(page.allLabel)}</a></p>
+      </section>`;
+}
+
 function newsletterForm(pack, { compact } = {}) {
   const idPrefix = compact ? "nl-compact" : "nl-page";
   return `<section class="newsletter-box" id="newsletter">
@@ -622,6 +644,7 @@ ${rendered.html}
 ${relatedHtml}
         </div>
       </section>
+      ${agroReadingHtml(lang, article.id)}
       ${newsletterForm(pack, { compact: true })}
     </div>
   </article>
@@ -687,6 +710,7 @@ function buildIndex(lang, articles) {
       <div class="blog-card-grid">
 ${cards}
       </div>
+      ${agroReadingHtml(lang, "index")}
       ${newsletterForm(pack)}
     </div>
   </section>

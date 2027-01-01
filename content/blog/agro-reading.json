@@ -1,0 +1,164 @@
+{
+  "indexUrl": "https://agro.spicelab.cl/la-ciencia.html",
+  "soilAnalysisUrl": "https://agro.spicelab.cl/analisis-de-suelo.html",
+  "links": {
+    "soil-analysis": {
+      "href": "https://agro.spicelab.cl/analisis-de-suelo.html",
+      "label": "Análisis de suelo agrícola para parcelas y agricultores"
+    },
+    "muestrear-suelo": {
+      "href": "https://agro.spicelab.cl/la-ciencia/como-muestrear-suelo-huerto.html",
+      "label": "Cómo muestrear suelo para decidir mejor el huerto"
+    },
+    "que-mide-analisis": {
+      "href": "https://agro.spicelab.cl/la-ciencia/que-mide-analisis-de-suelo.html",
+      "label": "¿Qué mide un análisis de suelo y para qué sirve?"
+    },
+    "suelo-degradado": {
+      "href": "https://agro.spicelab.cl/la-ciencia/como-evaluar-suelo-degradado.html",
+      "label": "Cómo evaluar suelo degradado antes de cultivar"
+    },
+    "conductividad": {
+      "href": "https://agro.spicelab.cl/la-ciencia/cuando-medir-conductividad-electrica-huerto.html",
+      "label": "Cuándo medir conductividad eléctrica en el huerto"
+    },
+    "ph-agua-suelo": {
+      "href": "https://agro.spicelab.cl/la-ciencia/ph-agua-versus-ph-suelo.html",
+      "label": "pH agua versus pH suelo para producir mejor"
+    },
+    "acidez-suelo": {
+      "href": "https://agro.spicelab.cl/la-ciencia/acidez-suelo-hortalizas-que-medir.html",
+      "label": "Acidez del suelo en hortalizas: qué medir"
+    },
+    "lluvias-intensas": {
+      "href": "https://agro.spicelab.cl/la-ciencia/caso-manejo-lluvias-intensas-huerto.html",
+      "label": "Caso: manejo de lluvias intensas en el huerto"
+    },
+    "encharcamiento": {
+      "href": "https://agro.spicelab.cl/la-ciencia/que-hacer-ante-encharcamiento-huerto.html",
+      "label": "Qué hacer ante encharcamiento en el huerto"
+    },
+    "riego-invernadero": {
+      "href": "https://agro.spicelab.cl/la-ciencia/riego-eficiente-para-invernadero.html",
+      "label": "Riego eficiente para invernadero sin improvisar"
+    },
+    "acolchado": {
+      "href": "https://agro.spicelab.cl/la-ciencia/como-hacer-acolchado-huerto-productivo.html",
+      "label": "Cómo hacer acolchado en un huerto productivo"
+    }
+  },
+  "pages": {
+    "index": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Además de estos análisis sobre minería, agua y clima, SPICe Agro publica artículos sobre el suelo, el riego y los cultivos. Si tienes una parcela o un huerto en el sur de Chile, también puedes conocer en qué consiste el análisis agronómico de suelo, que evalúa la fertilidad del terreno.",
+        "linkIds": ["soil-analysis"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "In addition to these articles on mining, water and climate, SPICe Agro publishes articles on soil, irrigation and crops. If you have a property or a garden in southern Chile, you can also learn about its agronomic soil analysis, which assesses the fertility of the land. The following links lead to content in Spanish.",
+        "linkIds": ["soil-analysis"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "01": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Si quieres conocer la composición de un terreno agrícola, SPICe Agro explica cómo tomar muestras y evaluar un huerto antes de cultivar. Estos artículos tratan sobre la evaluación agronómica del suelo, por lo que no reemplazan un estudio específico de contaminación.",
+        "linkIds": ["muestrear-suelo", "que-mide-analisis"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "If you want to learn about the composition of agricultural land, SPICe Agro explains how to take samples and evaluate a garden before planting. These articles cover agronomic soil assessment, so they do not replace a specific contamination study. The following links lead to content in Spanish.",
+        "linkIds": ["muestrear-suelo", "que-mide-analisis"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "02": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Si quieres conocer la composición de un terreno agrícola, SPICe Agro explica cómo tomar muestras y evaluar un huerto antes de cultivar. Estos artículos tratan sobre la evaluación agronómica del suelo, por lo que no reemplazan un estudio específico de contaminación.",
+        "linkIds": ["suelo-degradado", "muestrear-suelo"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "If you want to learn about the composition of agricultural land, SPICe Agro explains how to take samples and evaluate a garden before planting. These articles cover agronomic soil assessment, so they do not replace a specific contamination study. The following links lead to content in Spanish.",
+        "linkIds": ["suelo-degradado", "muestrear-suelo"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "03": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Las sales también se pueden medir en el suelo y en el agua de riego de un huerto. Si te interesa esa aplicación, en La Ciencia explicamos cuándo medir la conductividad eléctrica y cómo comparar el pH del agua con el del suelo.",
+        "linkIds": ["conductividad", "ph-agua-suelo"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "Salts can also be measured in garden soil and irrigation water. If you are interested in that application, La Ciencia explains when to measure electrical conductivity and how to compare the pH of water and soil. The following links lead to content in Spanish.",
+        "linkIds": ["conductividad", "ph-agua-suelo"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "04": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "El drenaje ácido de mina es un problema distinto de la acidez natural de muchos suelos agrícolas. Sin embargo, si quieres conocer cómo se evalúa la acidez y el estado de un suelo antes de sembrar, puedes leer estos artículos de La Ciencia.",
+        "linkIds": ["acidez-suelo", "suelo-degradado"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "Acid mine drainage is different from the natural acidity of many agricultural soils. However, if you want to learn how acidity and the condition of soil are assessed before planting, you can read these articles in La Ciencia. The following links lead to content in Spanish.",
+        "linkIds": ["acidez-suelo", "suelo-degradado"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "05": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Para conocer el arsénico del agua se necesitan mediciones específicas de ese elemento. Otras mediciones, como el pH y la conductividad eléctrica, sirven para evaluar el agua que se usa para regar un huerto, y en La Ciencia explicamos cómo interpretarlas.",
+        "linkIds": ["ph-agua-suelo", "conductividad"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "Determining arsenic in water requires measurements specific to that element. Other measurements, such as pH and electrical conductivity, help assess water used to irrigate a garden, and La Ciencia explains how to interpret them. The following links lead to content in Spanish.",
+        "linkIds": ["ph-agua-suelo", "conductividad"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "06": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "Los cambios en las lluvias también afectan a los huertos. Si cultivas tu propia tierra, en La Ciencia encontrarás lecturas para proteger el suelo cuando llueve mucho y cuando el huerto se encharca.",
+        "linkIds": ["lluvias-intensas", "encharcamiento"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "Changes in rainfall also affect vegetable gardens. If you grow your own food, La Ciencia has articles on protecting the soil during heavy rain and dealing with waterlogged ground. The following links lead to content in Spanish.",
+        "linkIds": ["lluvias-intensas", "encharcamiento"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    },
+    "07": {
+      "es": {
+        "heading": "Sigue leyendo en SPICe Agro",
+        "intro": "La disponibilidad de agua también importa a quienes cultivan. En La Ciencia explicamos cómo diseñar el riego de un invernadero y cómo cubrir el suelo para conservar la humedad del huerto.",
+        "linkIds": ["riego-invernadero", "acolchado"],
+        "allLabel": "Ver todos los artículos de La Ciencia"
+      },
+      "en": {
+        "heading": "Related reading from SPICe Agro",
+        "intro": "Water availability also matters to people who grow food. In La Ciencia, we explain how to design greenhouse irrigation and how to cover the soil to retain moisture in a vegetable garden. The following links lead to content in Spanish.",
+        "linkIds": ["riego-invernadero", "acolchado"],
+        "allLabel": "See all articles in La Ciencia"
+      }
+    }
+  }
+}
