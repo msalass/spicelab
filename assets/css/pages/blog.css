@@ -315,7 +315,7 @@
     line-height: 1.3;
 }
 
-.agro-reading > p {
+.agro-reading > p:not(.agro-reading-all) {
     color: var(--text-secondary);
     margin: 0 0 16px;
     line-height: 1.7;
@@ -344,8 +344,11 @@
     color: var(--teal-deep);
 }
 
-.agro-reading-all {
+.agro-reading > p.agro-reading-all {
     margin: 14px 0 0;
+    color: var(--navy);
+    line-height: 1.5;
+    font-size: 1rem;
 }
 
 .agro-reading-all a {
